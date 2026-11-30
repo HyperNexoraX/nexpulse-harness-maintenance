@@ -1,5 +1,5 @@
 {
-  "generated-from": "f6b17ab0deecadda810903e6a6215124c3096ba2",
+  "generated-from": "1ea8a19c031f961c0da17cb9645ba10e5b622fd9",
   "hosts": [
     "claude-code",
     "codex"
@@ -105,10 +105,10 @@
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/confirmation-boundaries.md": "101414489fbc04368b11991b5884d705bb48e22902d26d1bb3a9c7506575a87d",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/records-and-specification.md": "c20dadd8bc01eae982e471d6965451fb0fc53387e4edfeda021317b357d238b5",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/session-boundaries.md": "004ff90cafd8a45cb86d0247490e5c9337e6b948329b44c105824cef366dbdae",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/session-state.md": "05520f72797f7a9e52cdf436cbd8a2d4d9eae9bd44c67f179da9b437974c24e1",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/MAPPING.md": "7f6df40fde43ae394e345672e394d2a285a8bc1ebf49b08c8f7cd8a3d6ecc2c6",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/README.md": "8fc97a32d980765f9d2aa85d3f06af86728aa2ec3b4b1537d293b8e33b8364d3",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/session_context.py": "f76369e50338d9ccb147775dbc0fd5f38ca1ba0e3f13b6280b46ed0dce8b2fab",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/session-state.md": "5bb5eabedba10c2b40759d3a7a3b7da6a8f9416a1ad91ad349190f34f1e31d3c",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/MAPPING.md": "a0c40d33bbac167ef652def81da59ed7baed2db88b09728b0307e108fcf710d4",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/README.md": "8f61f0fed7faa1394f48d16521a48eff88f76386f3a9bbfa6f5a1d4c690a31db",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/session_context.py": "83abeee4e959b43a5be653b8b19aba672fb33d8a962d439798e6306278816f05",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/session_context.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/decision.md": "5ac78df8492233f93b1493efb5e4dc527dc97a0eb9f4e831f15e6d1053236153",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/evidence.md": "58765de5a505ff5ff255e3fdc44dfcebe24579e31dc6c500a38f30161ac65418",
@@ -121,7 +121,7 @@
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/record.md": "310e82a5ea6c8181b901757fec9eaa252ebec82a55e359c0362f4fca7ca80f11",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/session.md": "f2cc8a90b80b86f3bb2efd399b0faf8077025d9c06d47cb32b411ee79180a59e",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/specification.md": "e0f8b0970e11a6738858d7260b492e5071ae528aace974476bba776ee72db5ec",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/topic.md": "e1988950202346bfca4d0bec1d6aff9e7cb3d9dca6e589b1afe108a6b8e7d7cf",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/templates/topic.md": "fb43b0449ee156dce1e211a936ce875fb32cb392f8b8f065f23d55673da5258f",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/BODY.md": "2e7bd8280f59540ca257472a3d3381776b23c8d528c3057e281a9ddd8a3e7076",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/FRONTMATTER.yaml": "bd60da5fe53b898826f1b114a7ca9118d2da908d3f3ffd7593c86ab291ae27fc",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/rules/consumer-migration-and-verification.md": "a06b7748bd5eac8f47386cf69669c0136bb7d0e90210911fe7e945a892bf0d2d",
@@ -2026,7 +2026,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "f6b17ab0deecadda810903e6a6215124c3096ba2",
+  "revision": "1ea8a19c031f961c0da17cb9645ba10e5b622fd9",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
