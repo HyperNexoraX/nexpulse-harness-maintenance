@@ -1,5 +1,5 @@
 {
-  "generated-from": "f37f2f1ad94b538ace57e9922e50b7c6bb054ac3",
+  "generated-from": "3a341232e0598d1966aaca5b6e0087875074d6e7",
   "hosts": [
     "claude-code",
     "codex"
@@ -130,15 +130,15 @@
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/rules/consumer-migration-and-verification.md": "a06b7748bd5eac8f47386cf69669c0136bb7d0e90210911fe7e945a892bf0d2d",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/rules/extraction-scope-and-ownership.md": "93d36d85791a15f174a396c7a8a20b6b181486069d78ac0f4655579b9c6e2f47",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/rules/sharing-eligibility.md": "3917976826a7772e0de88beb580c63948f10085e00a73c576762502a0214819f",
-    "nexpulse/ongoing/skills/nexpulse-rca/BODY.md": "58cb173dfc01b9491003aa40aeb707cba0c16c169749f91cce0708145c70f322",
+    "nexpulse/ongoing/skills/nexpulse-rca/BODY.md": "397f08c12a6e53170ed7f4ed79b06f32c1368e689ae87f23e8142281a51964a1",
     "nexpulse/ongoing/skills/nexpulse-rca/FRONTMATTER.yaml": "ec12a2f15079438478a5d1fbdc7993a7e70a5bb5faf4bfbc0cd9545801073199",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/analysis-by-kind.md": "f12a65bfff2ead314ffcb9fb8d1094404aeb625e59f562b0e5b7d343713cd121",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/case-record.md": "c4dc8b66765a48a2ca66f2d564e6b4bcf76f634f983215bb6c0eb2988d359bdb",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md": "d20b1b55b6664564910dcbd431889d467a44f4cc5d507b0cc5624075464460a5",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-entry.md": "8158e83d76db48a0b4ef319dc6bad72e4efe901e0d0c8bbecd57723c962fce4e",
-    "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md": "a5e37c0921c4076b9418723330d814aa37ea1469d844748a0f103c747650422a",
-    "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md": "30624d4e4d5dd621e8143800133fd4ba0e1af10ae6dd9431fb6aebad078f74eb",
-    "nexpulse/ongoing/skills/nexpulse-rca/templates/issue-comment.md": "51f4977e426bafa67aad37c251c58aef059de41b06bb4b5c6ecb797b1a829ed7",
+    "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md": "71a0233bcde44c6ca0df9f3b7895251c7b56e660d8e729282b5a2ad480bd743c",
+    "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md": "f9c06ba77964efb124219a1e011251ffaeaf5e9ff100064148f3e53202199f63",
+    "nexpulse/ongoing/skills/nexpulse-rca/templates/issue-comment.md": "dbd94ac459d25b5d7b5b3a44c989139a179ad75fd7c170059c86b01cd17ab8d6",
     "nexpulse/ongoing/skills/nexpulse-rca/templates/rca-case.md": "b64005efc2179a6fada249f8602b4b2af1791be89b66efef7e2ffe8b1f93c8c6",
     "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md": "2df8cb76fcd1bea8f09c564fb00b7ce0c7cf4e1a98b0b7a14575fcdbeb12c092",
     "nexpulse/ongoing/skills/nexpulse-skill-engineering/FRONTMATTER.yaml": "8b0e74ca748e8d04fa4590a3dc0f0e9043cbb80826f504823f38b0e4244eb77e",
@@ -156,7 +156,7 @@
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/references/configuration-evidence.md": "7ce6b6e1f4d18a3b30562e01d162ef3748d5337a86c64d835f05dc836cb13038",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/references/configuration.yaml": "7f5d74d6ab42c831759fe05c0b936387410f873450cf73a5ea2830b26a7a8b44",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/configuration.md": "2e2d0de6d6afcbb479e115a8318e3ca9f34d453230751cedd03b03d8ef11d23f",
-    "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/cost-and-execution.md": "d851cfa131aedf749a6fcdd8fccfcc626293fedaadcc4fd5cbd7ceb89afccf4c",
+    "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/cost-and-execution.md": "c3c7f62027055c7c57fd2749045c940f35c3faeeb2ed6698d2b11991efe492c5",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/existing-unverified-items.md": "15cfc88b9efcab1f4f8ddcfe926aaa14e696e07728c4711a15ef15f96c74627f",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/expectations-and-regression.md": "1d6fb44e2a7efcc779bbbe4d59c54d994b18718914084ee8a86df7c37487cbbc",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/judge-calibration.md": "fe8cbacf5deddc5053bfcb26894f67712536d2da9531b2c9635db37cbbcbdde9",
@@ -1471,6 +1471,10 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md",
       "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
     },
     {
@@ -1480,6 +1484,10 @@
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md",
       "to": "nexpulse/ongoing/skills/nexpulse-skill-evaluation/BODY.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-evaluation/rules/cost-and-execution.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -2082,7 +2090,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "f37f2f1ad94b538ace57e9922e50b7c6bb054ac3",
+  "revision": "3a341232e0598d1966aaca5b6e0087875074d6e7",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
