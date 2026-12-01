@@ -1,5 +1,5 @@
 {
-  "generated-from": "3a341232e0598d1966aaca5b6e0087875074d6e7",
+  "generated-from": "42c66c397c1ca73533ac930c8e1aa2859cd7b72c",
   "hosts": [
     "claude-code",
     "codex"
@@ -81,23 +81,25 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md": "e8dc45db90638de89d33e887644e8b48d1d3cef57fc8c64e8828af2a84f0cc23",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md": "5e52b6bacd7f5ea5ee961dd0a01d0822709b2fa2904533c2a6862fac84c39b83",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-review-and-validation.md": "ce64f8601e14b62b64c6698d2eabc64c9469b82c6dfdda8268d663d6137495d1",
-    "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md": "8bef394f3de9a448de2ab7b2053d5ea5cd5b266f6869f15d995ba56c22cc4c21",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md": "e71a8429ab28c4f3e853b1e455c0ccbcfcf20fa8eaeacda33bc1fcba493ba69b",
     "nexpulse/ongoing/skills/nexpulse-decision-records/FRONTMATTER.yaml": "96c419341ab821cbe62606dccef7fc33a489133c658879d97bc64b617ff82b80",
     "nexpulse/ongoing/skills/nexpulse-decision-records/references/git-history-lookup.md": "28fcb23cda91cdbbbd6890c4fbf0bbfff17e807c2ba176bd201cfbc681168d18",
     "nexpulse/ongoing/skills/nexpulse-decision-records/rules/adr-format-and-status.md": "710109abaa5ad818d512619633366e4f71207fe4a16749e7d98f8ba4029d1bac",
     "nexpulse/ongoing/skills/nexpulse-decision-records/rules/authoring-reconciliation.md": "66b2fa372dc4a144de9b526c5a4852675dbb01cd008a011c342e6063cb47fac3",
     "nexpulse/ongoing/skills/nexpulse-decision-records/rules/compilation.md": "b51866a2497c3668c1f695cbd7eeaf5e18343ca106ea2a406893dae2efbdc29b",
-    "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md": "9c63115f14da596071b5d5578262d7fbf536c99a539976184147643f9c2c4495",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md": "93a0c64ed3e0a2e6ac873b110418bd12455f919ce6d1653eab34aa45bb43375a",
     "nexpulse/ongoing/skills/nexpulse-decision-records/rules/reading-and-lookup.md": "996314a027db68eee00c6f3d3a951497c7ecb448e0bfa30f0eb46d1d816cda77",
-    "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md": "2306702e9a0ccd5405d699d010f1e104f9a079d43615d2765cb7f4e950de2f5a",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md": "b7ab4e9bc3b2a940ddf0b8aff8842db675123a5cd163a87ab2723e190e903e2b",
     "nexpulse/ongoing/skills/nexpulse-decision-records/rules/supersession.md": "d2bb697069191313156d42ef98a767742868ee7f52bd2653731f1c67887cd1f5",
     "nexpulse/ongoing/skills/nexpulse-decision-records/scripts/decision_records/MAPPING.md": "50050a2e1eb970e64318fa340480b35db3278ba22f6a7a2c173a80bab66afcc7",
     "nexpulse/ongoing/skills/nexpulse-decision-records/scripts/decision_records/README.md": "3f01307d95ee6512840c23dae64476b9f353419b21bf02595fd4fe3e678c6e20",
     "nexpulse/ongoing/skills/nexpulse-decision-records/scripts/decision_records/decision_records.py": "24c80dacce70c2f7e4ff61b9b0251f65d3250071c9f474f0678899ad3780a10a",
     "nexpulse/ongoing/skills/nexpulse-decision-records/scripts/decision_records/decision_records.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
-    "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr-checklist.md": "0189194eb2c84fbc6a5fbc629159ac6ef7f5d84faa00f19eba8433bb0a48c5bc",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr-checklist.md": "7138436f2046e9f3143e49ca654788d79d46dbca15da9a6b391092f1672a0fdb",
     "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr.example.md": "c9591135e38c7a610fcfe5a3129b93348042d416106f10b2cf67e0215713b782",
     "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr.md": "8e085fd483ae415ba32f8e101541a2e2c855e06e88504b5b474f15e368df27f3",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/templates/merged-adr-update-report.md": "4233447117550adcc2dcc3081246e9d88ce0f1ac98549d8d9448ffdcfa72589d",
+    "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md": "c84b7a4ea0d7ed13c980dee6451088a334593589836c5054811611988322350a",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/BODY.md": "ae9de03db588f25e1bb2e1699c91051419a6f1fa522e22be2dd55d5435e9cbb3",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/FRONTMATTER.yaml": "fa768405c020844fe67e50b1aa9fa29b5b8460ba3551d9376365307150e5c255",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/profiles/skill.md": "e37349895ba85a2729faac1a25e627c061f62a051c6706be8aea6e14fd53a4e2",
@@ -907,7 +909,15 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr-checklist.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/authoring-reconciliation.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/adr-checklist.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
@@ -919,11 +929,19 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/references/git-history-lookup.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/merged-adr-update-report.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
@@ -987,7 +1005,23 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/merged-adr-update-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/merged-adr-update-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/merged-adr-update-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/merged-adr-corrections.md",
@@ -1015,6 +1049,10 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/compilation.md"
     },
     {
@@ -1023,11 +1061,27 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
       "to": "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/startup.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/scripts/decision_records/README.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/removal-from-tree.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/templates/removal-report.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/supersession.md",
@@ -2090,7 +2144,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "3a341232e0598d1966aaca5b6e0087875074d6e7",
+  "revision": "42c66c397c1ca73533ac930c8e1aa2859cd7b72c",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
