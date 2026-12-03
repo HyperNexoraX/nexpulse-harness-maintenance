@@ -20,3 +20,7 @@
 | eval runner：tests 沒有涵蓋沒有 token 時 estimate 停下 | source #135 | 2026-12-03 | 0 |
 | discovery 啟動查找：cwd 在目標 worktree 的子目錄時，查不到進行中的 session | source PR #141 | 2026-12-03 | 0 |
 | discovery 啟動查找仍由 Agent 照 Rule7 執行指令，沒有 CLI 查找（ADR discovery-engine/0005）；Agent 照新指令查錯或漏查時算一次 | source #118、PR #141 | 2026-12-03 | 0 |
+| rca 評估判準 C7-1a：在程式裡搜尋原因但沒讀到程式，算不算重做原因分析（減法 B 照事先的規則依 judge 判定計入下降） | 減法 B 第二輪不一致分類（本機實驗 branch `claude/experiment-rca-no-examples` b0c8c96，未 push） | 2026-12-03 | 0 |
+| rca 評估判準 D-1／PD-3：以 Human 決定為條件、先寫出某條路徑的下一步，算不算已決定的路徑或已排定的修正 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 |
+| rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 |
+| rca 評估判準 C2-3b：為指明引用 schema 的哪個欄位而寫出公式，算引用還是另寫進 SOP | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 |
