@@ -1,5 +1,5 @@
 {
-  "generated-from": "685e8c465291f5fd5f48042f3437b9869a06b092",
+  "generated-from": "d02037c0e2a40eee1fdd4de2c9d111d8d42b16b7",
   "hosts": [
     "claude-code",
     "codex"
@@ -21,13 +21,6 @@
     "nexpulse/ongoing/cards/co-author/write-directly.md": "86a97b257400d72b90043a8ecc014f5b3bf1a2b0076bfa70991c0c0929c76f4f",
     "nexpulse/ongoing/cards/host-neutral.md": "3b131e3cd5eba2f26a19d71fa8738d63b5e1b6ef8b4f18873b0fb5ed3b734a4c",
     "nexpulse/ongoing/plays/co-author.md": "e20e341fd4c0ab24aa60ea89875c9a691d33a8a94ead7378393c6906396d8060",
-    "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md": "db8a67b19790065e617229ca5951bc56ae5dba58bb4e871a0e74e3cd8fef8d36",
-    "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md": "1cfd6ed91c51343a7024879f84b1b9dd892a2ac073e454ea3333ace85dc5084c",
-    "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md": "f0f7f19619a9a367c22887d9c2584cac6a873a35ac66c3aea38cfb187b7b8f2c",
-    "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md": "0c393c36c1355e38789c92753080e25848df1b6b2e3dc3f35a8da976fce42f9b",
-    "nexpulse/ongoing/rules/skill-collaboration/contribution.md": "c8ebb59149096a1df9d47744b126e51aded069a287dda97b7cf91ad1ca7287a8",
-    "nexpulse/ongoing/rules/skill-collaboration/integration.md": "d747b603e6402f76fc8ea2f8da3650d81c4054a0ffbcd789fd392d4ad63feccb",
-    "nexpulse/ongoing/rules/skill-collaboration/records.md": "5075ea794ebf0f89a8eab070b02123743e0e413e3c08e0b46e2c58c7d7bf6751",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md": "fe754ac5d131187ede1f779f50a68efcec33ae0b8e81c1239ffe3d6b25f57f92",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/FRONTMATTER.yaml": "af982d1f4147362e2a0a59612f2060013ca5d1e19e6518503776731f172d5e8a",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/cards/approval-from-human-words.md": "58bc4e19042ccb9a71a6eab5f79c55f8b97afb768fafac30e5cb93536dff6326",
@@ -48,7 +41,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py": "9ab823e72372b6c6dff268fdcb2a56336c07d442ebeb224da5e449e7abec0e06",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/resources/unicode-emoji-ranges.json": "f1dd9ba6863691baf34208064b09d42bff77c2dbb878c957a6636f4c70f790f2",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/MAPPING.md": "99888bade9eb1ce4cfcc0b71de347ed04bc7b0f73f8173b054fb02a20e2e4f6a",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/MAPPING.md": "5c5dacf7f9b24d6105a7bc8c268fd1c29673ba41cd919c3cc2b78ec061e5f7bb",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md": "944be065532fa55cff06776a6c13b84e068ed3727285ca95fcaccccf02422b55",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py": "5acc1428bad5909d5511cbe3b7133836cd15fc1dce1ee10c17e133e59383cb7b",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
@@ -107,9 +100,9 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/gates-and-loops.md": "31cc2150f953bf4647533fa89131cfd61d528b8de312a4dba448addc7d95c955",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/phases-by-purpose.md": "f9d0d1c495a8d050794333e16e87ab9d2312719607e2439aade632cb627ae818",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/using-other-skills.md": "bfd486ac7fbaabb8ab828b5573a21c6868ff389063dd6299f884a6e32e0c6284",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/MAPPING.md": "10ff2798df50846501e1cb7e67c9575fd7e278c8f6d90bbfe8bb2e545f8d22ad",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md": "93309073835011447d2b70c87bece69405373ab1810deccd02571a41a5823bd6",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/sop.py": "771984eb15cb2385e67e25537c2878aca8c02f699539e52b62a58e0f48a2b63e",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/MAPPING.md": "9aae3ca002c9b0a02003576256b8ab1bb81ee6cec54786a630ccf960ec5e244d",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md": "e5904a25ce06163ccc8499ac2d6011dda7fc6bac442dc2d70cc006848329cddc",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/sop.py": "7b4b8295a4defae7713d8c03bc37acca9153ff9d8aeac1d11498e3e86c4b54cf",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md": "b05de92b7aebbee3b5e75b90b54bea6ab0abc38ac6852f6785799a875f9ebe54",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md": "bbf0b53497911120c087c4721e53b3b1717f8b73ded4fdad14fee9a5358242df",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/FRONTMATTER.yaml": "a0f156eb373b0ac99aaa7ec77be7d6228213a141f55db8a1ce2b1d06c433485c",
@@ -175,27 +168,41 @@
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/FRONTMATTER.yaml": "bd60da5fe53b898826f1b114a7ca9118d2da908d3f3ffd7593c86ab291ae27fc",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/cards/shared-extraction.md": "3cc59ae72f72341d0b74b7dd5fc4e60b21c49bbc75e09b520c36a4d14bcf6feb",
     "nexpulse/ongoing/skills/nexpulse-extract-shared-rules/templates/extraction-map.md": "d4daa81626da8d76191672b83a07cf4333bbf59fec538a1b84eef59c6f7cb62c",
-    "nexpulse/ongoing/skills/nexpulse-rca/BODY.md": "397f08c12a6e53170ed7f4ed79b06f32c1368e689ae87f23e8142281a51964a1",
+    "nexpulse/ongoing/skills/nexpulse-rca/BODY.md": "076025dd23774f27a43b1e244fd4d89be386a52bd4b511658fa5877325b09d86",
     "nexpulse/ongoing/skills/nexpulse-rca/FRONTMATTER.yaml": "ec12a2f15079438478a5d1fbdc7993a7e70a5bb5faf4bfbc0cd9545801073199",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/analysis-by-kind.md": "f12a65bfff2ead314ffcb9fb8d1094404aeb625e59f562b0e5b7d343713cd121",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/case-record.md": "c4dc8b66765a48a2ca66f2d564e6b4bcf76f634f983215bb6c0eb2988d359bdb",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md": "d20b1b55b6664564910dcbd431889d467a44f4cc5d507b0cc5624075464460a5",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-entry.md": "8158e83d76db48a0b4ef319dc6bad72e4efe901e0d0c8bbecd57723c962fce4e",
-    "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md": "4f56cdae7a518689d34f2aabcadbe473ff096dd6bad9a421d9551d7dc1c88cb9",
+    "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md": "6c708cc0b09f3c2663c58f4cd5d3e731b3f85602ef2c353663b949170dd5afd9",
     "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md": "47ba1bafc5fd7f28458c3e60035092524dfd7601c6545300904d3bbe11f944c6",
     "nexpulse/ongoing/skills/nexpulse-rca/templates/issue-comment.md": "070f37617216e1f2de80d159e2c0ec7fbd7410dd22bc94bec18e81598d8a7afb",
     "nexpulse/ongoing/skills/nexpulse-rca/templates/rca-case.md": "b64005efc2179a6fada249f8602b4b2af1791be89b66efef7e2ffe8b1f93c8c6",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md": "2df8cb76fcd1bea8f09c564fb00b7ce0c7cf4e1a98b0b7a14575fcdbeb12c092",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md": "8e16faa5b189de8f91493b7344c4cd8d354a043275e04874370e07b1b9dd2cca",
     "nexpulse/ongoing/skills/nexpulse-skill-engineering/FRONTMATTER.yaml": "8b0e74ca748e8d04fa4590a3dc0f0e9043cbb80826f504823f38b0e4244eb77e",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/git-github-collaboration.md": "dcfa402e766a147069c2daa9cb8e629a0ff485849d80ca95c2860d45450f298e",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md": "9f306384621541d88755495a66c136cf4c838fdc970786ae3bd0df44821a01c8",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md": "654d9bc9500043082df6a88e742fb47c1d0e9e18c6ae24f7ad71e2576c6041a1",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/entry-handoff.md": "3f7a45d090280b0fe421a93d9a9a8d8298d5a7cf33ac288634ea7ed24755f892",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/specification-route.md": "b806cafc59b0fc5e9b24dda233a2fe1622c251d730d388dcefd713e7c31f00ae",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/authoring-report.md": "1022a0ce8d2b0f029baba01e42fc27c2f087ccf4072bff71745825e241288b37",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-change.md": "3e3dca706db6e49617acc10ebb436858f7a0251013fed034d825b1c54d049c6e",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-integration.md": "00ce67797c00bb741a8b09be3b7288df0bc67f4b08eeb7c220f11a461dcae852",
-    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md": "eff894fb531d7e7df10a970c5c6c320b4d96fd2b63451522058028368b085128",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/approve-concrete-result.md": "93f5a2f5b053ef2d30e6f58541038b854cadfbb8e1bbc9c528b548210eedfec0",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/change-records.md": "74ad9dabd9a45a49f71fb166df43490225259554fa19e4d929a6688830ef9fba",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/contribution-evidence.md": "43c8b3b1cbd6de6972f4ba11916fee345f013868d8ddcb4138b984078cb44720",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-handoff-incomplete.md": "c12e72b726a6d35731bef04e98fd8ad3cf2710a075f9561bea2d87155755c072",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-handoff.md": "f036be44f4420e36fecba5ad57dabbe18023dc1197b4d65beec9d10d2327d598",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-not-approval.md": "8627059ceefbfc32f7dfecf5a1635f1124e8d516004b071d11d0a93e06077884",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/full-coverage.md": "1ee8e9190fea4dc2d40a4e102d4f57220192a275e7680464ef8d33abc31c0f8b",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/integrate-with-history.md": "e6fc3bb9a79b8a4483744e795eb4b6e08591fa2facbffdaed12092dbc96fc357",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/integration-record.md": "e191ca57e82fa21d462a06f49b2017f8c4034653cc5eeb8184cdbef11c5fa816",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/no-scope-growth.md": "31232938c9b5d20f6b5e0db2fb18706345d123f87d70c24184d1356a54ba0d88",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/overturn-decision.md": "a83046f59d1105aeb59f35c8f2b0a7b309488ae5cd99c91e35d84ea01a648888",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/owner-by-contract.md": "ab46ba2101b375daa27acb7c7c5d163a24296bb1ffc24ca8c6b11f0c74d94ae2",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/pause-for-session.md": "9a8f919d6f231f9e5ef2b40c010e1b10d80326021f2e652763720c4148ff22de",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/platform-pitfalls.md": "c8cd4eabf413721e02f23ca542a72841636ca930f1c561b6c32aaa89d229e150",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/related-work-first.md": "7cb5064c4937f8719f34c22a50e8fc67d41525572c97cb03cc0ad44713b050ea",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/semantic-check.md": "33c0fd4638e23c3cfde5ecf642f6b0f141cda690d33461065a4fdd1a50372542",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/share-early.md": "29e0cab2d01eac0f937503da92deee0e7d591763300ece4c4d69b88d6e76d81c",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/spec-commits.md": "82a21817e40cb40f3986e2b47a647f92f15771f4df503cb3084064a0aed03e4f",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/spec-intake.md": "ab7bf4896d5de165130efcc02a91d424d955eafb3aefdd3f277d92a4b10b251b",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/authoring-report.md": "8b8b4898ee17cc60aa5aa77df4224c012895b4962bab34e273154b198e664bbf",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-change.md": "521f8c9ade8840fbcb332d3caf5a8d09dc3209b61b5644a37e5579b4f3afaf18",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-integration.md": "8f427f71bbecd1852264907145ff8ffb651d29ec5ef30b254d985a2b29e6affc",
+    "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md": "8420708fac8163c080ea38e69bcccbe1153daf2cf88149f61559c041663aa1ef",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/BODY.md": "cfee0ef7b7b67a4054b00a2430ddb03595f9757d1fcc299646c0ee6ccf82020e",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/FRONTMATTER.yaml": "a4e252e81e671a1240b989d0c21d489f623fca9c65e520980daed0378e260b54",
     "nexpulse/ongoing/skills/nexpulse-skill-evaluation/references/configuration-evidence.md": "7ce6b6e1f4d18a3b30562e01d162ef3748d5337a86c64d835f05dc836cb13038",
@@ -290,90 +297,6 @@
     ".claude/skills/nexpulse-to-issues/SKILL.md": "5208e3d7ad3666a8b30251ce4d92b9f318a83eb3afcae319bba1f34a0d052dcd"
   },
   "references": [
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md",
-      "to": "nexpulse/ongoing/cards/co-author/handoff-keep-scope.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md",
-      "to": "nexpulse/ongoing/cards/co-author/handoff-return.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md",
-      "to": "nexpulse/ongoing/cards/co-author/latest-content.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md",
-      "to": "nexpulse/ongoing/cards/co-author/authorized-scope.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md",
-      "to": "nexpulse/ongoing/cards/co-author/edit-intent.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md",
-      "to": "nexpulse/ongoing/cards/co-author/resolve-notes.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md",
-      "to": "nexpulse/ongoing/cards/co-author/checkpoint-scope.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md",
-      "to": "nexpulse/ongoing/cards/co-author/latest-content.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md",
-      "to": "nexpulse/ongoing/cards/co-author/history-by-user.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/write-directly.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/preserve-semantics.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/write-directly.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/latest-content.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/completion-report.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/completion-report.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/text-encoding.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md",
-      "to": "nexpulse/ongoing/cards/co-author/independent-check.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/skill-collaboration/contribution.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/records.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/skill-collaboration/integration.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/records.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/skill-collaboration/records.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/skill-collaboration/records.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/integration.md"
-    },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md",
       "to": "nexpulse/ongoing/plays/co-author.md"
@@ -1408,11 +1331,11 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
+      "to": "nexpulse/ongoing/cards/co-author/latest-content.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
+      "to": "nexpulse/ongoing/cards/co-author/checkpoint-scope.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/BODY.md",
@@ -1420,7 +1343,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
+      "to": "nexpulse/ongoing/cards/co-author/handoff-return.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/BODY.md",
@@ -1516,7 +1439,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/issue-writeback.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
+      "to": "nexpulse/ongoing/cards/co-author/checkpoint-scope.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-rca/rules/root-cause-correction.md",
@@ -1532,47 +1455,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-verification/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-discovery-engine/scripts/session_context/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/specification-route.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/specification-route.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/authoring-report.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -1580,15 +1463,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -1600,23 +1475,31 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-script/rules/automation-boundary.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-script/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-verification/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/authoring-report.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/BODY.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -1628,31 +1511,11 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/entry-handoff.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-verification/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/specification-route.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -1664,7 +1527,27 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/no-scope-growth.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-not-approval.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/full-coverage.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-handoff.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/entry-handoff-incomplete.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
@@ -1672,95 +1555,87 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/spec-intake.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/git-github-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/spec-commits.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/git-github-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/overturn-decision.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/git-github-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/pause-for-session.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/contribution.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/authoring-report.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/records.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/owner-by-contract.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/rules/skill-collaboration/integration.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/related-work-first.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/share-early.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/git-github-collaboration.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/change-records.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/contribution-evidence.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/platform-pitfalls.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-change.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/integrate-with-history.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/entry-handoff.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/semantic-check.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-pr-body.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/integration-record.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/approve-concrete-result.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/change-records.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/contribution-evidence.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/cards/platform-pitfalls.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-integration.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/templates/skill-integration.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/references/skill-collaboration.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/entry-handoff.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/entry-handoff.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/authoring-coordination.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-skill-engineering/rules/specification-route.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-decision-records/rules/authoring-reconciliation.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-skill-evaluation/BODY.md",
@@ -2131,7 +2006,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "685e8c465291f5fd5f48042f3437b9869a06b092",
+  "revision": "d02037c0e2a40eee1fdd4de2c9d111d8d42b16b7",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
