@@ -27,3 +27,4 @@
 | rca 評估判準 C2-3b：為指明引用 schema 的哪個欄位而寫出公式，算引用還是另寫進 SOP | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | frontmatter 部位表的 gate 欄連到整份 `scripts/frontmatter/README.md`，`skill_lint load` 把 18.8 KB 全算進 play Phase 3 第 5 步 | M1 回顧 | 2026-12-03 | 0 | |
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
+| 入口 BODY 的 template 沒抽（Purpose、一步 SOP、一張表，是 M1 與 M2 入口的共同形狀）；C1 寫 coding router 入口時再抽 | M2 設計，source PR #149 | 2026-12-04 | 0 | |
