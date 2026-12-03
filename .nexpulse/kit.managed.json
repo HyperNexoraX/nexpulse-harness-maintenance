@@ -1,5 +1,5 @@
 {
-  "generated-from": "3693ace3841552a5a015a5d78bb5551553bc6dca",
+  "generated-from": "685e8c465291f5fd5f48042f3437b9869a06b092",
   "hosts": [
     "claude-code",
     "codex"
@@ -12,7 +12,7 @@
     "nexpulse/ongoing/cards/co-author/handoff-keep-scope.md": "ac94d8d83c1f968f809cd07592ed4fbc223de13544046deb4bd36ba19cb9c8bc",
     "nexpulse/ongoing/cards/co-author/handoff-return.md": "6a616b59a2fb748ffbeb62797ea758116459e88c82a0ecd0357348a2395da02c",
     "nexpulse/ongoing/cards/co-author/history-by-user.md": "d6408cda62151410203b0da0c8f04867eaffcf76a05b298524a0d0fa56f45094",
-    "nexpulse/ongoing/cards/co-author/independent-check.md": "01bc1e224d54c5089a969f9f04febe9199084e1d2c43e58f95191216effa8016",
+    "nexpulse/ongoing/cards/co-author/independent-check.md": "2cbdc949a19261e3f1e828d87f956c1f256236aa7a538f3c3c2b39c9dceddbec",
     "nexpulse/ongoing/cards/co-author/latest-content.md": "cc9f0b08b6a5571bda6835a0a1cf2c1fbc39475f8e957219613a5eda07a70d01",
     "nexpulse/ongoing/cards/co-author/preserve-semantics.md": "22b5ea1796551987331ec54c9ab551f51fe6e56030b35dafa4a10a3127184c4f",
     "nexpulse/ongoing/cards/co-author/released-artifacts.md": "b77933e5aeb1ebf668f73a33a787259f7ce8fd64bc6dc309d61f365205c91755",
@@ -20,7 +20,7 @@
     "nexpulse/ongoing/cards/co-author/text-encoding.md": "33bd51919d0d5c947400d578973b3234577af3c894513ba7177b71aef82fecd2",
     "nexpulse/ongoing/cards/co-author/write-directly.md": "86a97b257400d72b90043a8ecc014f5b3bf1a2b0076bfa70991c0c0929c76f4f",
     "nexpulse/ongoing/cards/host-neutral.md": "3b131e3cd5eba2f26a19d71fa8738d63b5e1b6ef8b4f18873b0fb5ed3b734a4c",
-    "nexpulse/ongoing/plays/co-author.md": "835c739ac89361b4905cd2538038d70e88c594394ffa8346662df3ad9dbcf928",
+    "nexpulse/ongoing/plays/co-author.md": "e20e341fd4c0ab24aa60ea89875c9a691d33a8a94ead7378393c6906396d8060",
     "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md": "db8a67b19790065e617229ca5951bc56ae5dba58bb4e871a0e74e3cd8fef8d36",
     "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md": "1cfd6ed91c51343a7024879f84b1b9dd892a2ac073e454ea3333ace85dc5084c",
     "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md": "f0f7f19619a9a367c22887d9c2584cac6a873a35ac66c3aea38cfb187b7b8f2c",
@@ -118,7 +118,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/fixed-vs-variable.md": "a38a6050dd381bb9f72d4921ebd969ac052bf245293150a065b82c02b0d666e0",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/native-format.md": "aa1287116db990c2ac137bb55159139d7b449d933dc2d938c71affc619304867",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/optional-and-repeated.md": "28c6aac90c993f7224ff3422ad7876e8d17c37e2ba8119291d6ffc46670454db",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md": "40debfee524fcbadd6d8fcda2df64f3ff85f1db1fa0346ea71f957428f83bfaf",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md": "903113f876045140d6a8e0b9712c02f133015f54ed94508e91cc9aaccd091fdc",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/placeholders.md": "dca1d72ae9d62be757f454276ad95fc1f6413c3d59ba5578d0e1430c969fbdb0",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/reference-not-copy.md": "374ca4f93f409f7180290ecf720a61ef3dde6390bc6d0295396ca5da56187233",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md": "2260c600a89be09fc33ad50b9e7b4ed125f0e356375387d839596ec69ea1050b",
@@ -2131,7 +2131,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "3693ace3841552a5a015a5d78bb5551553bc6dca",
+  "revision": "685e8c465291f5fd5f48042f3437b9869a06b092",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
