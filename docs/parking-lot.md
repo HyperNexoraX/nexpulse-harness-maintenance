@@ -18,3 +18,5 @@
 | eval runner：受測 workspace 沒有 Git root | source #121 | 2026-12-03 | 0 |
 | eval runner：claudeMdExcludes 沒有跳脫 glob 特殊字元 | source #134 | 2026-12-03 | 0 |
 | eval runner：tests 沒有涵蓋沒有 token 時 estimate 停下 | source #135 | 2026-12-03 | 0 |
+| discovery 啟動查找：cwd 在目標 worktree 的子目錄時，查不到進行中的 session | source PR #141 | 2026-12-03 | 0 |
+| discovery 啟動查找仍由 Agent 照 Rule7 執行指令，沒有 CLI 查找（ADR discovery-engine/0005）；Agent 照新指令查錯或漏查時算一次 | source #118、PR #141 | 2026-12-03 | 0 |
