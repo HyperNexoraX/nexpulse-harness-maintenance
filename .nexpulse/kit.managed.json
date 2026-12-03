@@ -1,5 +1,5 @@
 {
-  "generated-from": "ba0e7fd7a99d2b3fb3223fa693f3926af6c1ad30",
+  "generated-from": "82cff70decc11bba6c4a24467c4882fca7078fb7",
   "hosts": [
     "claude-code",
     "codex"
@@ -27,7 +27,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/derive_unicode_ranges/README.md": "0727f06ff3c69daf87efe4ff9ef26cd3e8ba3cf3d69ab860c0e4988076ba11d1",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/derive_unicode_ranges/derive_unicode_ranges.py": "244e39bb6d3ca07d8a460d82e8490002d8593b766177979c8ec83b9c19d473dd",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/MAPPING.md": "baa6cfcd33e01a9cf45639a07c2e1479b81811846bbc662ba41d23ec13269336",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/README.md": "3c4057f6289e8ab4a124accdae93f9851bd4cbac3c335eacaf603360374d4e5f",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/README.md": "bdf1cc767cf2eb6b617f54efe863613c025e7a189aa1d5c71de47ff643f9a2a5",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/_mutation_protocol.py": "ac91f3e3272e4448e097f685d3eebc294885ced17df99896da3a35ddb7080c41",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py": "9ab823e72372b6c6dff268fdcb2a56336c07d442ebeb224da5e449e7abec0e06",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
@@ -44,7 +44,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/rules/completion-checks.md": "9af49b20d33c01ed5cc94a75208e46f30d92aa528b3365972dfcf2db35bd629a",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/rules/purpose-semantics.md": "105893a5a5a5a86b934a36efaf8cfab768589b89f11e315746b5840690efb0b0",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/MAPPING.md": "a3d0fa188e61f19d6b8af0b7c236332c414f6500ae794802c84fc9f2e7dabece",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/README.md": "06977ea1268eeff88f784a50902e06835eded00521609f4c17cb9625f2ce0261",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/README.md": "0e16a384c7e7a90470c89438e5cdb52e3d3d3abdc0cf6e4e088e2b7648677bd4",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/purpose.py": "9e0469ca149803eb532e4b61316c02f4d6ef6293b727d1106c6f5e38d449ff7b",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/templates/purpose.md": "33eaadfa496c8671f5e21e45de26f7da01e9cd01b6357502d877cbf1e8661fd4",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md": "60d10a5a0a429cfe497cc0cc6200e20b984c22cabc409d9ccb3c408a62e54a95",
@@ -56,7 +56,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/levels-and-structure.md": "95d6f167c1f5fca0864b550a63774bbd834f561bb727df265f5b15aae3bdf3a9",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/semantic-review.md": "416da3592f1f0b3fa84e2718fd5f5c5f0ae245b2b16804ecf1381cad201be4c5",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/MAPPING.md": "318244e98bc7740ebee0f262ae14a8b0124ed3cb8c4b93fb93963f1abe2dbd27",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md": "cead20ccb55eb9c4fe86b0052aa6a47c6116e2a799463906c661cfa023662388",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md": "43d3b3f3ae5985911aa29f7310916e6a4edb56da3111341c1e190e47549b8a8e",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/rules.py": "ea3dab1884472aa64169a6426ad53119d070a9c6640a4579b8a78e4eac52da64",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/clause-destination-map.md": "ef2cf91a48142fb8e36691e34b9d9c29edc701e2e478968c29028493c6b7ce04",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md": "42a3d49a6a1bbc1a249ea2e08715fd7cf37e05fe909ce245a3a1befb267e9673",
@@ -77,7 +77,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/control-flow-and-semantics.md": "fba770d1af88b1a448152d7bd663a7f1e24506397b7aeff0289ff187fbe896b4",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md": "8333efeb11f1685980ba5946114dd7b51fba413583f7c32f631353dc4e7de697",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/MAPPING.md": "b3f8169792c41855884be7fdff678674fc84e62527bfedb4b23f8a0b316828dd",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md": "77551386b2eb2a1a49657bc38435b209561ee4ebd1009895057b73a411d76dc8",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md": "25e718f4facfb1f070a5dac3e75cbaf775a94f4f0e5b850a71622902f27fa37b",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/sop.py": "771984eb15cb2385e67e25537c2878aca8c02f699539e52b62a58e0f48a2b63e",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md": "c557f3f87f52dafccf73627038958068f308979245d6e14a901a1e0f6affba25",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md": "988df6733cc1a27a4aa34154fba25a68c4adffba697887fb0922b652e08d2eb8",
@@ -112,7 +112,7 @@
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/exploration.md": "50f0c3fb46a2dc570b7ea2f6c15bbf5fde674ab5b00fb1a214102cddcb1418f5",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/questioning.md": "36cdfe4ad104aa76549965717781f0109be616767db8a42bb3a2284427069064",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/review-and-completion.md": "18259725590d9d6039a045cf80060a8cbaa6f140b049c733b9e825fd1ecc74a3",
-    "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/startup.md": "e55504a5020747fc6d867fb008ea02911126edb6f5a76d30970ab2e381f42b14",
+    "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/phases/startup.md": "d7db4540695af1ee54cc4b9f78f2453a03db724416275a4a277f7e6d31c37ffa",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/confirmation-boundaries.md": "101414489fbc04368b11991b5884d705bb48e22902d26d1bb3a9c7506575a87d",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/records-and-specification.md": "c20dadd8bc01eae982e471d6965451fb0fc53387e4edfeda021317b357d238b5",
     "nexpulse/ongoing/skills/nexpulse-discovery-engine/rules/shared/session-boundaries.md": "004ff90cafd8a45cb86d0247490e5c9337e6b948329b44c105824cef366dbdae",
@@ -185,9 +185,9 @@
     "nexpulse/ongoing/skills/nexpulse-skill-verification/rules/conflict-resolution.md": "70aff3238885e5f33f150c5a5570df372f25a49a0c41b7590aaf7b8b270856ce",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/rules/independent-check-dispatch.md": "f1343f8eb7a888430a8ee2da459ce7b7453bcbaab9209cc3014c5319af1f1272",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/rules/independent-check-execution.md": "e6ffcf1c26a15c15cd32c707b0f84d8c6c41623656a9443a6d919fcaa8781eef",
-    "nexpulse/ongoing/skills/nexpulse-skill-verification/rules/verification-report.md": "b3821d61b3ebad3f3125533241b8bc480331620f43ead62ab2bd44851ae5e4d6",
+    "nexpulse/ongoing/skills/nexpulse-skill-verification/rules/verification-report.md": "86696223791d0f13e975c025588be620dd14cb00bd5b0d9674c3aecc6c68b8e2",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/scripts/verification/MAPPING.md": "61de46aa36bb5c04ac38fbc15c3540b97b3ede547300d8f4f33302971e2da61b",
-    "nexpulse/ongoing/skills/nexpulse-skill-verification/scripts/verification/README.md": "0c22714b561f60a3f73ee4d6269cc773ac9838870edce162c64e2dbaea0da8ea",
+    "nexpulse/ongoing/skills/nexpulse-skill-verification/scripts/verification/README.md": "2a46e82cfaa9d9242cc53afc36d8c277a27458d764de6d612269c83ddca5c0db",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/scripts/verification/verification.py": "bf8ee3349c21d4fa1ea7053620dab90773db63bc88e07b67d1e05aa0d615d94c",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/templates/independent-check-request.md": "945db0acda322a780af597d5df91bf3acd410256ddf221e5c050fb72e5f23519",
     "nexpulse/ongoing/skills/nexpulse-skill-verification/templates/independent-check-result.md": "df94888d8a083accd00acdb3aafbb21a8373225cdbb77cb94d53c72a43d9b76d",
@@ -2235,7 +2235,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "ba0e7fd7a99d2b3fb3223fa693f3926af6c1ad30",
+  "revision": "82cff70decc11bba6c4a24467c4882fca7078fb7",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
