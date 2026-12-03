@@ -37,8 +37,10 @@ Set-Location nexpulse-harness-maintenance
 
    ```powershell
    ./scripts/kit.ps1 preview --revision FULL_SOURCE_SHA
-   ./scripts/kit.ps1 apply --plan-id APPROVED_PLAN_ID
+   ./scripts/kit.ps1 apply --plan-id APPROVED_PLAN_ID --approval-fingerprint APPROVAL_FINGERPRINT --approval-statement "HUMAN_APPROVAL_WORDS"
    ```
+
+   `APPROVAL_FINGERPRINT` 是 Human 核准的那份 preview 回傳的 `approval-fingerprint`，`HUMAN_APPROVAL_WORDS` 是 Human 核准時的原話；少了任一項，apply 回 `APPROVAL_REQUIRED`，不寫入。
 
 3. 一起 stage `vendor/nexpulse-harness`、`.nexpulse/kit.json`、`.nexpulse/kit.managed.json`、preview 列出的 changed paths，以及需要調整的 `.gitattributes`。
 4. 執行 `./scripts/kit.ps1 status --check-index --verify-available`。回 `SYNCED` 後在 feature branch commit，再開 PR。
