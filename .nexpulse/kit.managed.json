@@ -1,5 +1,5 @@
 {
-  "generated-from": "70eb2647743ead7066c7cc2a5e0cb1fefa17e29f",
+  "generated-from": "f3545f91218bc589a4ca311f5a609634e7496c25",
   "hosts": [
     "claude-code",
     "codex"
@@ -26,7 +26,6 @@
     "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md": "f0f7f19619a9a367c22887d9c2584cac6a873a35ac66c3aea38cfb187b7b8f2c",
     "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md": "2c47c5e19b706ec27ff4e2542e5e916c56070868c2746d7ad8f897dd40d51ccd",
     "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md": "0c393c36c1355e38789c92753080e25848df1b6b2e3dc3f35a8da976fce42f9b",
-    "nexpulse/ongoing/rules/skill-body/section-layout.md": "7513ccccfaa8b42ef2f7e337d8e1d8753e2275341e4328b833e711915a1e53dd",
     "nexpulse/ongoing/rules/skill-collaboration/contribution.md": "c8ebb59149096a1df9d47744b126e51aded069a287dda97b7cf91ad1ca7287a8",
     "nexpulse/ongoing/rules/skill-collaboration/integration.md": "d747b603e6402f76fc8ea2f8da3650d81c4054a0ffbcd789fd392d4ad63feccb",
     "nexpulse/ongoing/rules/skill-collaboration/records.md": "5075ea794ebf0f89a8eab070b02123743e0e413e3c08e0b46e2c58c7d7bf6751",
@@ -48,7 +47,7 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py": "9ab823e72372b6c6dff268fdcb2a56336c07d442ebeb224da5e449e7abec0e06",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/resources/unicode-emoji-ranges.json": "f1dd9ba6863691baf34208064b09d42bff77c2dbb878c957a6636f4c70f790f2",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/MAPPING.md": "6461edb8009fc5ba6bba4fa27a958a4c663e4c15dc84baa8fc81360e63ff82de",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/MAPPING.md": "82cc078f22445cca90164bd42fe021a26652ea1940dca53d9ad3cf2bfda21f2a",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md": "fdc590b90e8fb4ae7664111fb2fa255dcb72418600303ece8df13e903444203e",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py": "5acc1428bad5909d5511cbe3b7133836cd15fc1dce1ee10c17e133e59383cb7b",
     "nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
@@ -64,18 +63,23 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/README.md": "0e16a384c7e7a90470c89438e5cdb52e3d3d3abdc0cf6e4e088e2b7648677bd4",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/purpose.py": "9e0469ca149803eb532e4b61316c02f4d6ef6293b727d1106c6f5e38d449ff7b",
     "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/templates/purpose.md": "957f59c4e20f1a4a8b70ad60ecec59819c75d2f9d00a380e5701246048eeb873",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md": "60d10a5a0a429cfe497cc0cc6200e20b984c22cabc409d9ccb3c408a62e54a95",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md": "21dcbfb9d2fb658010dac4ebbf53c6daf0ad2eb2568ad168603422d1699ddb9c",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/FRONTMATTER.yaml": "72bb7a4e3353945687970ece85632fd5ee819ab6db929d08aeaa5663dcc24b0b",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/authoring-scope.md": "b1f2f8451f654c0046e7ffbf213196afb673809d4bd0530ce404db7d1340427d",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/classification-and-granularity.md": "b50dc644cf6ff94dee3c3cbfc7b44403d6d21ff649bf4291444a4a4508c3a1a8",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/example-quality.md": "0155fa80e834056d0e8bdd425624a11ba91af789fa8ad6a658070ef9199773fe",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/file-layout-and-references.md": "093c5cdd7898209ded98307aecea63ec72fe77279ee3f3ea7be528cb35af3e91",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/levels-and-structure.md": "95d6f167c1f5fca0864b550a63774bbd834f561bb727df265f5b15aae3bdf3a9",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/semantic-review.md": "416da3592f1f0b3fa84e2718fd5f5c5f0ae245b2b16804ecf1381cad201be4c5",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/MAPPING.md": "318244e98bc7740ebee0f262ae14a8b0124ed3cb8c4b93fb93963f1abe2dbd27",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md": "43d3b3f3ae5985911aa29f7310916e6a4edb56da3111341c1e190e47549b8a8e",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/rules.py": "ea3dab1884472aa64169a6426ad53119d070a9c6640a4579b8a78e4eac52da64",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/clause-destination-map.md": "ef2cf91a48142fb8e36691e34b9d9c29edc701e2e478968c29028493c6b7ce04",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/card-source.md": "ac59fff1e6795339a21cc19063a6b5f57418a508328f352e37f532e671f908db",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/clause-destinations.md": "f2359afb6f351f359c176d6743e9dec557f28a42612f71e41155780ac7e7eb79",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/content-classification.md": "49209242788dd8787b62e80e0d0ffa5c882260f861374cc5d9edf34c008ee04c",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/dependency-not-routing.md": "e0de34e6f9982df7a42dbf1ee6042e90f9ee466dc8f94ce84ba38b191f949b86",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/examples-follow-contract.md": "234dff925119bbcfbbb69e6daa203d3fdfbecc3ba91b8ae2d9e7c884256b1105",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/file-naming.md": "29cca694a9b22d295dd751a4b92be421bc520f7a0a3e4333f4bda78d2607eaba",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/one-judgment.md": "1fa97ea63b14d420fc8b9ed22d4b66bfc2908404209bf983acc082b4de63cb15",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/paths-and-references.md": "90a5a591109fb4eb24cc9a93d5f3995d602dbbf57ec67bff43345aa29a32ee7f",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/split-by-usage.md": "e37f298f7930d4f9e113be3587f436462919b70983f7c420abf88986f7e0f8b3",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/strength-authority.md": "97011a43051d3f4896aefbda7d2006159b4e8a9354084998797de09035264237",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/MAPPING.md": "93adac9ddd3405f2ce5e70eb6230c58593d509aaffc28f2e3a251af2e7bfa1a3",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md": "65cae8c6cc68425c5761c341947acd89cd610ee73e7c3737753d0e57ef617967",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/rules.py": "5d309c648ace9e008c2f2471bb600f6c01ab76e9e1bfc8cf4bae5de946dc3842",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/card.md": "79f349748ab524dca51438d7def55b0eb6957f3597293e31bfd803be628223b2",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/clause-destination-map.md": "d88f06fca187a83a26dbce2ddce1b6d1c43304bac7366c23a32fb59dc5a5bd9c",
     "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md": "42a3d49a6a1bbc1a249ea2e08715fd7cf37e05fe909ce245a3a1befb267e9673",
     "nexpulse/ongoing/skills/nexpulse-author-skill-script/BODY.md": "cc862efbbba1e8904e76c2e72a96b8cc892e85243cfb3b4eb8125b79425ae961",
     "nexpulse/ongoing/skills/nexpulse-author-skill-script/FRONTMATTER.yaml": "c2001ceb8c641d5a03644a9962e1705a1b87cf360ed71f1904cdcd77cbc3b68a",
@@ -88,22 +92,30 @@
     "nexpulse/ongoing/skills/nexpulse-author-skill-script/templates/script-completion-report.md": "4dee095e2de257d6bb1abc9b950a08fab7843e270f2ccced165e2dc7200dbb07",
     "nexpulse/ongoing/skills/nexpulse-author-skill-script/templates/script-mapping.md": "13f4b83c55d9e1bb572777e2c12264bbf3abf6b9216a182bdbf305ffa6a60695",
     "nexpulse/ongoing/skills/nexpulse-author-skill-script/templates/script-readme.md": "b1daed6203991842732e6ec0113685d30382e8c4b92076ed41d1aefe4829ac66",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md": "a3a966612adeb1314629bb2673cfbd987f4eeb1cf4cef5347d05dee487b0f2a3",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md": "9cf4ae529c99818a5d858d8575d6a7f0ae287623bf185654fd96c87ba0c7408c",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/FRONTMATTER.yaml": "451d938330fbb815b1f3a5419659f6c3744c22e4a960e1daa9a5f9a3be622979",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/artifact-management.md": "706664e821a5f0405514b8ede9fcdc56ecc7685c07b3cb8745576ef417a36e40",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/control-flow-and-semantics.md": "fba770d1af88b1a448152d7bd663a7f1e24506397b7aeff0289ff187fbe896b4",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md": "8333efeb11f1685980ba5946114dd7b51fba413583f7c32f631353dc4e7de697",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/MAPPING.md": "75ef685548c64ca63b3bcff2ddad43bb7a03989649db9dddeb10d6eb1ef5e5eb",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/context-references.md": "d6f571cf8fbd77dfe9d19f986252efd46ede887d4fc5b6e8c959c2fd57eb7d70",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/gates-and-loops.md": "31cc2150f953bf4647533fa89131cfd61d528b8de312a4dba448addc7d95c955",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/phases-by-purpose.md": "f9d0d1c495a8d050794333e16e87ab9d2312719607e2439aade632cb627ae818",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/using-other-skills.md": "bfd486ac7fbaabb8ab828b5573a21c6868ff389063dd6299f884a6e32e0c6284",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/MAPPING.md": "10ff2798df50846501e1cb7e67c9575fd7e278c8f6d90bbfe8bb2e545f8d22ad",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md": "93309073835011447d2b70c87bece69405373ab1810deccd02571a41a5823bd6",
     "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/sop.py": "771984eb15cb2385e67e25537c2878aca8c02f699539e52b62a58e0f48a2b63e",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md": "c557f3f87f52dafccf73627038958068f308979245d6e14a901a1e0f6affba25",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md": "988df6733cc1a27a4aa34154fba25a68c4adffba697887fb0922b652e08d2eb8",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md": "b05de92b7aebbee3b5e75b90b54bea6ab0abc38ac6852f6785799a875f9ebe54",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md": "bbf0b53497911120c087c4721e53b3b1717f8b73ded4fdad14fee9a5358242df",
     "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/FRONTMATTER.yaml": "a0f156eb373b0ac99aaa7ec77be7d6228213a141f55db8a1ce2b1d06c433485c",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/markdown-format-and-placeholders.md": "e39cfb92aaf36714c2e045e2b0c99edd1438a757da9e64d99cece2a3622d904c",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/native-format-templates.md": "f22d75332884ec11925e84c83af930e46cfae21c437d430054d06debd006e7ff",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md": "e8dc45db90638de89d33e887644e8b48d1d3cef57fc8c64e8828af2a84f0cc23",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md": "5e52b6bacd7f5ea5ee961dd0a01d0822709b2fa2904533c2a6862fac84c39b83",
-    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-review-and-validation.md": "ce64f8601e14b62b64c6698d2eabc64c9469b82c6dfdda8268d663d6137495d1",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/binding-strength.md": "03ec07df854da297c007241c846950c7bf8eea42bfd6c5f434d450110fe7bec4",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/fill-comments.md": "d25a498dbe1ecd0209110493a764c1a058052b432ad06461e752c539e653863b",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/fixed-vs-variable.md": "a38a6050dd381bb9f72d4921ebd969ac052bf245293150a065b82c02b0d666e0",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/native-format.md": "aa1287116db990c2ac137bb55159139d7b449d933dc2d938c71affc619304867",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/optional-and-repeated.md": "28c6aac90c993f7224ff3422ad7876e8d17c37e2ba8119291d6ffc46670454db",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md": "40debfee524fcbadd6d8fcda2df64f3ff85f1db1fa0346ea71f957428f83bfaf",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/placeholders.md": "dca1d72ae9d62be757f454276ad95fc1f6413c3d59ba5578d0e1430c969fbdb0",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/reference-not-copy.md": "374ca4f93f409f7180290ecf720a61ef3dde6390bc6d0295396ca5da56187233",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md": "2260c600a89be09fc33ad50b9e7b4ed125f0e356375387d839596ec69ea1050b",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/validate-by-filling.md": "ea9f8487d4ff2f927b7c98d193c9abd7624adfb4afa3bdb40f7205ce8641ac5c",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md": "8e7fabcadb4a3fda5b368b08eea2de9a0c3a283a1c8ad963edf06b8365c9e346",
+    "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md": "d97a8eb0c1715e18193e21f8c56af6181c5f996dabecbd22128a603b2432e4c5",
     "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md": "0f933813b0c84fc355fa32dc3e5456db4b2f6c67102b42428e5cb7f06726c086",
     "nexpulse/ongoing/skills/nexpulse-decision-records/FRONTMATTER.yaml": "96c419341ab821cbe62606dccef7fc33a489133c658879d97bc64b617ff82b80",
     "nexpulse/ongoing/skills/nexpulse-decision-records/references/git-history-lookup.md": "28fcb23cda91cdbbbd6890c4fbf0bbfff17e807c2ba176bd201cfbc681168d18",
@@ -356,14 +368,6 @@
       "to": "nexpulse/ongoing/cards/co-author/independent-check.md"
     },
     {
-      "from": "nexpulse/ongoing/rules/skill-body/section-layout.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-purpose/scripts/purpose/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/rules/skill-body/section-layout.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md"
-    },
-    {
       "from": "nexpulse/ongoing/rules/skill-collaboration/contribution.md",
       "to": "nexpulse/ongoing/rules/skill-collaboration/records.md"
     },
@@ -533,27 +537,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/authoring-scope.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/file-layout-and-references.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/classification-and-granularity.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
@@ -561,103 +545,79 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/file-layout-and-references.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/levels-and-structure.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/example-quality.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/paths-and-references.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-portability/host-neutrality.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/content-classification.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/one-judgment.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/split-by-usage.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/strength-authority.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/card-source.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/file-naming.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/paths-and-references.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/dependency-not-routing.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/examples-follow-contract.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/clause-destinations.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/examples-follow-contract.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/dependency-not-routing.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/card.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/semantic-review.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/classification-and-granularity.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/file-layout-and-references.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/levels-and-structure.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/example-quality.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-portability/host-neutrality.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/semantic-review.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/scripts/rules/README.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/authoring-scope.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/authoring-scope.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/authoring-scope.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/clause-destination-map.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/levels-and-structure.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/semantic-review.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-script/BODY.md",
@@ -789,23 +749,7 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/artifact-management.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/control-flow-and-semantics.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
@@ -813,55 +757,39 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-portability/host-neutrality.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/phases-by-purpose.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/gates-and-loops.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-body/section-layout.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/using-other-skills.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/context-references.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/gates-and-loops.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/using-other-skills.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/control-flow-and-semantics.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-portability/host-neutrality.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/cards/context-references.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
@@ -869,10 +797,6 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md"
     },
     {
@@ -880,60 +804,8 @@
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/scripts/sop/README.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/artifact-management.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/templates/sop.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/classification-and-granularity.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/step-structure-and-context.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-sop/rules/control-flow-and-semantics.md"
-    },
-    {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/authoring-handoff.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/markdown-format-and-placeholders.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/skill-portability/host-neutrality.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-review-and-validation.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/native-format-templates.md"
-    },
-    {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/rule-file.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
@@ -945,31 +817,83 @@
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/plays/co-author.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
       "to": "nexpulse/ongoing/skills/nexpulse-author-skill-script/BODY.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/git-checkpoints.md"
+      "to": "nexpulse/ongoing/plays/co-author.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/collaborative-editing.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/native-format-templates.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/markdown-format-and-placeholders.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/fixed-vs-variable.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/placeholders.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/optional-and-repeated.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/fill-comments.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/reference-not-copy.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/binding-strength.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/native-format.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/validate-by-filling.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/BODY.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/templates/card.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/scope-and-baseline.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/owner-and-location.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md",
-      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/rules/classification-and-granularity.md"
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/binding-strength.md"
     },
     {
-      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-review-and-validation.md",
-      "to": "nexpulse/ongoing/rules/collaborative-authoring/writing-and-completion.md"
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-rules/cards/content-classification.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-ownership-and-authority.md",
+      "to": "nexpulse/ongoing/cards/co-author/preserve-semantics.md"
+    },
+    {
+      "from": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/rules/template-requirement.md",
+      "to": "nexpulse/ongoing/skills/nexpulse-author-skill-template-file/cards/template-requirement.md"
     },
     {
       "from": "nexpulse/ongoing/skills/nexpulse-decision-records/BODY.md",
@@ -2260,7 +2184,7 @@
       "to": "nexpulse/ongoing/skills/nexpulse-rca/rules/evidence-and-causality.md"
     }
   ],
-  "revision": "70eb2647743ead7066c7cc2a5e0cb1fefa17e29f",
+  "revision": "f3545f91218bc589a4ca311f5a609634e7496c25",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
