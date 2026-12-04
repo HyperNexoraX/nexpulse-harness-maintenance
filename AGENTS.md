@@ -39,4 +39,4 @@ Host 有沒有載入入口、模型有沒有照做、Git 與 CLI 的結果，三
 | 同一個行為的文字修正失敗兩次，就改結構（範本、資料形狀、script），或接受現狀 | — | PR review | S1 寫成 rca 的 card |
 | 同時只進行 1 個改善 bet、1 個小修 PR；source 的 open issue 超過 10 筆時，先關閉或移進 parking lot 才開新的。bet 的 appetite 用 Human 的 review 次數計（PR 數與退回次數），用完不自動追加 | — | 開新 issue 或 bet 前數一次 | 常設 |
 | bet 結束時一定採用 source；中途採用由 Human 決定；擋住 consumer 的修正立即採用 | — | Human | 常設 |
-| 減法 PR 的 `nexpulse/ongoing/` 淨行數不超過 0，PR 描述附 `git diff --numstat` 的合計 | — | PR review | 翻修（M5）結束時拿掉 |
+| 減法 PR 的 `nexpulse/ongoing/` prose（BODY、card、template、README、MAPPING）淨行數不超過 0；script 與 tests 的行數另報、不計入。PR 描述附 `git diff --numstat` 分兩項的合計 | — | PR review | 翻修（M5）結束時拿掉 |
