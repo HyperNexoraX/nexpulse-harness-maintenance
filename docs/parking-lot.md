@@ -7,6 +7,7 @@
 - 連續兩個 bet 都沒再出現，就刪掉那一列。最後一欄記下沒再出現的 bet。
 - 2026-12-03 M1 結束時看過：M1 期間沒有 consumer 的真實使用，原有 16 列都沒再出現。
 - 2026-12-04 M2 結束時看過：M2 期間也沒有 consumer 的真實使用，「沒再出現」說明不了缺口不重要。Human 決定全部保留，最後一欄不加 M2。
+- 2026-12-05 M3 結束時看過：M3 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M3。從 source PR #150 的已知限制加 4 列；active ADR 正文仍寫舊規則路徑（discovery-engine/0008、decision-records/0046）是確定要改的更正，排進 M4，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -21,7 +22,7 @@
 | eval runner：claudeMdExcludes 沒有跳脫 glob 特殊字元 | source #134 | 2026-12-03 | 0 | M1 |
 | eval runner：tests 沒有涵蓋沒有 token 時 estimate 停下 | source #135 | 2026-12-03 | 0 | M1 |
 | discovery 啟動查找：cwd 在目標 worktree 的子目錄時，查不到進行中的 session | source PR #141 | 2026-12-03 | 0 | M1 |
-| discovery 啟動查找仍由 Agent 照 Rule7 執行指令，沒有 CLI 查找（ADR discovery-engine/0005）；Agent 照新指令查錯或漏查時算一次 | source #118、PR #141 | 2026-12-03 | 0 | M1 |
+| discovery 啟動查找仍由 Agent 照 `find-open-sessions` card（原 startup Rule7）執行指令，沒有 CLI 查找（ADR discovery-engine/0005；M3 也沒加）；Agent 照新指令查錯或漏查時算一次 | source #118、PR #141 | 2026-12-03 | 0 | M1 |
 | rca 評估判準 C7-1a：在程式裡搜尋原因但沒讀到程式，算不算重做原因分析（減法 B 照事先的規則依 judge 判定計入下降） | 減法 B 第二輪不一致分類（本機實驗 branch `claude/experiment-rca-no-examples` b0c8c96，未 push） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 D-1／PD-3：以 Human 決定為條件、先寫出某條路徑的下一步，算不算已決定的路徑或已排定的修正 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
@@ -29,3 +30,7 @@
 | frontmatter 部位表的 gate 欄連到整份 `scripts/frontmatter/README.md`，`skill_lint load` 把 18.8 KB 全算進 play Phase 3 第 5 步 | M1 回顧 | 2026-12-03 | 0 | |
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
 | 入口 BODY 的 template 沒抽（Purpose、一步 SOP、一張表，是 M1 與 M2 入口的共同形狀）；C1 寫 coding router 入口時再抽 | M2 設計，source PR #149 | 2026-12-04 | 0 | |
+| discovery 有 5 對內容重疊、沒合併的 card：resume-from-checkpoint 與 backfill-verifiable、resume-from-checkpoint 與 one-place-each、unknowns-visible 與 clarification-markers、handoff-branch 與 focus-round、confirmation-visible 與 spec-ontology；用詞不同，`dups` 抓不到。只改了其中一張，或兩張給出不同做法時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 CLI README（33 KB）與 8 份模板（和 frontmatter 部位表連整份 README 同型）。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯，或真實 session 裡第二次手做同一串步驟時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時 `pause` 也回 UNFILLED_TEMPLATE。真實 session 想暫停卻被擋時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
