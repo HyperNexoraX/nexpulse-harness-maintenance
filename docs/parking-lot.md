@@ -7,7 +7,8 @@
 - 連續兩個 bet 都沒再出現，就刪掉那一列。最後一欄記下沒再出現的 bet。
 - 2026-12-03 M1 結束時看過：M1 期間沒有 consumer 的真實使用，原有 16 列都沒再出現。
 - 2026-12-04 M2 結束時看過：M2 期間也沒有 consumer 的真實使用，「沒再出現」說明不了缺口不重要。Human 決定全部保留，最後一欄不加 M2。
-- 2026-12-05 M3 結束時看過：M3 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M3。從 source PR #150 的已知限制加 4 列；active ADR 正文仍寫舊規則路徑（discovery-engine/0008、decision-records/0046）是確定要改的更正，排進 M4，不放這裡。
+- 2026-12-05 M3 結束時看過：M3 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M3。從 source PR #150 的已知限制加 4 列；active ADR 正文仍寫舊規則路徑（discovery-engine/0008、decision-records/0046）當時當成要改的更正，排進 M4；12-06 M4 設計時確認不算更正：dr/0041 規定正文的名稱後來改了不改寫，兩份寫入時路徑都正確。Human 選 U4 (a) 不改，也不放這裡。
+- 2026-12-07 M4 結束時看過：M4 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M4。M4 用 decision-records 取代 10 份 ADR，沒有碰到 #103、#116 的情況。從 source PR #151 的已知限制加 3 列。sv 的 description 與 Purpose 仍寫「改到行為」，是確定要改的矛盾，改 description 是 one-way，排進 M5，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -34,3 +35,6 @@
 | discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 CLI README（33 KB）與 8 份模板（和 frontmatter 部位表連整份 README 同型）。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯，或真實 session 裡第二次手做同一串步驟時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時 `pause` 也回 UNFILLED_TEMPLATE。真實 session 想暫停卻被擋時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進 30 張（58 KB）；`decision_records` README（25.5 KB）整檔算進來；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖與 `session_context` README（33 KB）。和 frontmatter、discovery 那兩列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
+| skill-evaluation/0003 寫「評估情境的判準由修改 Skill 的 PR 做獨立檢查核對」；sv/0014 之後，只改評估情境的 PR 是可逆的，沒有獨立檢查，只靠 PR review。評估解凍時重判 0003 要不要取代；解凍前出現只改情境的 PR 時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
+| decision-records 判為不進的 `D` 理由只寫在回報與 PR 描述，不進 repo（dr/0048、0050–0052）。session 移出 tree 後，只能從 `D` 本身判斷為什麼不進。之後要追某個 `D` 為什麼沒進 ADR 卻查不到時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
