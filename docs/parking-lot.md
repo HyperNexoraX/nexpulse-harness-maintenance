@@ -10,6 +10,7 @@
 - 2026-12-05 M3 結束時看過：M3 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M3。從 source PR #150 的已知限制加 4 列；active ADR 正文仍寫舊規則路徑（discovery-engine/0008、decision-records/0046）當時當成要改的更正，排進 M4；12-06 M4 設計時確認不算更正：dr/0041 規定正文的名稱後來改了不改寫，兩份寫入時路徑都正確。Human 選 U4 (a) 不改，也不放這裡。
 - 2026-12-07 M4 結束時看過：M4 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M4。M4 用 decision-records 取代 10 份 ADR，沒有碰到 #103、#116 的情況。從 source PR #151 的已知限制加 3 列。sv 的 description 與 Purpose 仍寫「改到行為」，是確定要改的矛盾，改 description 是 one-way，排進 M5，不放這裡。
 - 2026-12-07 S1 結束時看過：S1 期間仍沒有 consumer 的真實使用，原有的列除 #137 外全部保留，最後一欄不加 S1。#137 的缺口已由狀態表與 `rca_case.py validate` 修好，刪列。S1 取代 rca/0016、to-issues/0002 時遇到 #103 描述的情況一次，但不是 consumer 的真實使用，「真實使用中出現」維持 0。從 source PR #152 的已知限制加 3 列。rca 的 `tests/evaluation` 參考案件與 `tests/scenarios.md` 仍是舊範本，是評估解凍時確定要改的地方，記在計畫，不放這裡。
+- 2026-12-07 M5 結束時看過：M5 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M5。M5 取代 skill-engineering/0001 時又遇到 #103 描述的情況一次，仍不是 consumer 的真實使用，「真實使用中出現」維持 0。M5 讓 rca 最大一步的 load 再加 2,082 bytes（router 與 to-issues 的 BODY 變大），同 S1 加的 rca closure 那列。從 source PR #153 的已知限制加 4 列。Host 路由沒有實測已由 `route/0012` 的重新評估條件承接，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -41,3 +42,7 @@
 | `rca_case.py` 只檢查已知的六個舊位置有沒有狀態字眼，其他位置出現狀態不會被抓到；Agent 把狀態寫進新的位置時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Agent 是否照 BODY 的步驟呼叫 `rca_case.py validate` 沒有實測；真實的 RCA 案件沒跑 validate 就貼出留言、或結案時沒跑 `--closing` 時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | rca 的 closure 仍含 script 的 README 與 router 的 card 圖：Phase 1 closure 144 KB → 160 KB，是因為 `rca_case` 的 README／MAPPING 與 router 第 6 列經連結帶進 skill-engineering 的整串 card。和 frontmatter、discovery、decision-records 三列同型。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
+| Router 第 4 列（跨來源貢獻的分享）與第 6 列（整合共同 upstream 的 merge）可逆性欄寫 one-way，表下說明「one-way：做獨立檢查」，兩列的序列卻沒有獨立檢查；M5 只在 kit 列寫明「以 preview 的核准把關，不做獨立檢查」。Agent 在分享或整合時多跑、漏跑獨立檢查，或為此停下來問時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
+| Router 沒有「收到獨立檢查的交辦」那一列：verification 改 `human` 後，檢查方靠交辦第一行指向的 play 進入。M5 盲測第 16 句只拿到「照這個做」時，回答是請 Human 叫用 verification。真實的交辦沒被照 play 執行、而去找入口或叫 Human 叫用時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
+| Codex 不隱式啟用 10 個 `human` 入口，但是否仍把它們的 description 放進 context 沒有查證；Grok Build CLI、Gemini CLI、OpenCode 沒有 intent 的 control，這 10 個在那裡仍會被自動路由。在這些 Host 上 Agent 自己挑了 `human` 入口時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
+| frontmatter card `one-decision-at-a-time`（一次處理一個語意決定）和主 session 一次問 U1–Un「照建議／我要改」的做法，有兩種讀法：一份設計提案的同意，或違反這張 card。Human 在合併的詢問中漏看某一項、事後要改時算一次 | M5，source PR #153（獨立檢查「未核對」） | 2026-12-07 | 0 | |
