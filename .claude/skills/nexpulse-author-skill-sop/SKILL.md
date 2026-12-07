@@ -2,6 +2,7 @@
 name: nexpulse-author-skill-sop
 description: >-
   Author、validate 並 materialize Nexpulse Skill 的 canonical SOP。Use when 使用者要求建立、修改、修正或同步 Skill SOP。SKIP when 主要需求是撰寫 Skill 的其他部位，或執行／評估既有 SOP。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-sop/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md" -->

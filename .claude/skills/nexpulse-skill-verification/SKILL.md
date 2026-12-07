@@ -1,7 +1,8 @@
 ---
 name: nexpulse-skill-verification
 description: >-
-  產出 Nexpulse Skill 修改的驗證報告並進行獨立檢查，比對產出與 specification、ADR 及 author 規則是否矛盾。Use when authoring 完成而要逐項記錄 AC 結果並交辦獨立檢查、沒有 specification 的修改改到行為而要在交付前檢查，或收到獨立檢查的交辦而要執行檢查。SKIP when 主要需求是進行 discovery、author Skill 的各部位、彙整或取代 ADR，或執行 behavioral evaluation。
+  產出 Nexpulse Skill 修改的驗證報告並進行獨立檢查，比對產出與 specification、ADR 及 author 規則是否矛盾。Use when 依 specification 的 authoring 完成而要逐項記錄 AC 結果，one-way 的修改（新建 Skill，改 description、routing 或名稱，或對外寫入）要在交付前做獨立檢查，或收到獨立檢查的交辦而要執行檢查。SKIP when 主要需求是進行 discovery、author Skill 的各部位、彙整或取代 ADR，或執行 behavioral evaluation。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-verification/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-verification/BODY.md" -->

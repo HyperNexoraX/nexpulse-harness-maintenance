@@ -2,3 +2,5 @@ interface:
   display_name: "Nexpulse Decision Records"
   short_description: "將 discovery session 的決策彙整成 session 外的 ADR 並維護其狀態，包括決策被取代、已合併 AD…"
   default_prompt: "使用 $nexpulse-decision-records 處理這項需求。"
+policy:
+  allow_implicit_invocation: false

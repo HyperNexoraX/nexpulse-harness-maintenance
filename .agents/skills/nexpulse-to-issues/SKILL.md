@@ -1,7 +1,7 @@
 ---
 name: nexpulse-to-issues
 description: >-
-  把工作中發現的 issue 起草成目標 repository 所在平台的 issue，經 Human 核准後建立、併入既有 issue 或關閉。Use when 工作中發現 Skill 的產出不符預期或規則沒被照做、程式出錯或表現不對，或想到本次範圍以外的改善，要先記下來不當場修；或使用者要求記 issue、補證據、關閉 issue，或要建立修正某筆 issue 的 PR。SKIP when 主要需求是當場修正、對 issue 做 RCA 或整合評估，或發現的事屬於本次工作要處理的範圍。
+  把工作中遇到的失敗、阻礙、不可逆風險或文件矛盾起草成目標 repository 所在平台的 issue，經 Human 核准後建立、併入既有 issue 或關閉。Use when 使用中觀察到 Skill 的產出不符預期或規則沒被照做、程式出錯或表現不對，問題擋住手上的工作，發現可能造成不可逆後果的風險（例如核准被繞過、紀錄遺失），或真實使用中遇到文件互相矛盾，要先記下來不當場修；或使用者要求記 issue、補證據、關閉 issue，或要建立修正某筆 issue 的 PR。SKIP when 主要需求是當場修正、對 issue 做 RCA 或整合評估，發現的事屬於本次工作要處理的範圍，或只是讀文件推出的缺口、想到的改善而使用者沒有要求記。
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-to-issues/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-to-issues/BODY.md" -->
