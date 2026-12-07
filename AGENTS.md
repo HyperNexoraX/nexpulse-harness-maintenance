@@ -32,7 +32,8 @@ Host 有沒有載入入口、模型有沒有照做、Git 與 CLI 的結果，三
 
 | 約定 | 優先於 | 靠什麼執行 | 去處 |
 |---|---|---|---|
-| `nexpulse-to-issues` 的 description 與 Purpose 仍寫範圍以外的改善，以 `recording-scope` Rule1 的四類為準；讀文件推出的缺口當場修或寫進 `docs/parking-lot.md` | `nexpulse-to-issues` 的 description 與 Purpose | Human 核准 issue 時對照 | M5 改 description 與 Purpose 後整列刪除 |
+| `nexpulse-to-issues` 的 description 與 Purpose 仍寫範圍以外的改善，以 `recording-scope` Rule1 的四類為準 | `nexpulse-to-issues` 的 description 與 Purpose | Human 核准 issue 時對照 | M5 改 description 與 Purpose 後整列刪除 |
+| 讀文件推出的缺口，包括 kit 自己文件的矛盾，當場修或寫進 `docs/parking-lot.md`，不開 issue | — | Human 核准 issue 時對照 | 常設 |
 | 行為評估只在三個條件都成立時跑：改動針對已觀察到的失敗、預期效果大於雜訊、結果會改變合併決定。不新增情境與校準 | `nexpulse-skill-evaluation` 的觸發條件；rca `root-cause-correction.md` Rule5（改到行為必做行為驗證） | 開跑前的費用核准 | 常設（評估凍結期間沒有 Skill 承接） |
 | 同時只進行 1 個改善 bet、1 個小修 PR；source 的 open issue 超過 10 筆時，先關閉或移進 parking lot 才開新的。bet 的 appetite 用 Human 的 review 次數計（PR 數與退回次數），用完不自動追加 | — | 開新 issue 或 bet 前數一次 | 常設 |
 | bet 結束時一定採用 source；中途採用由 Human 決定；擋住 consumer 的修正立即採用 | — | Human | 常設 |
