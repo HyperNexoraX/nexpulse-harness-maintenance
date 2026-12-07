@@ -2,6 +2,7 @@
 name: nexpulse-author-skill-purpose
 description: >-
   建立、修改並核對 Nexpulse Skill 的 canonical Purpose。Use when 使用者要求建立、修改、修正或核對 Skill Purpose。SKIP when 主要需求是修改 Frontmatter、Rules、SOP、resources、完整 logical Body、Host projections、live released artifacts，或 promotion。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-purpose/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-purpose/BODY.md" -->

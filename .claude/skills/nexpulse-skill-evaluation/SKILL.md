@@ -2,6 +2,7 @@
 name: nexpulse-skill-evaluation
 description: >-
   以抽樣評估量測 Nexpulse Skill 的行為：在評估情境中多次執行受測者、由不同 Host 的 judge 依判準評分，比較修改前後的遵循率並標示退步；也維護評估情境與 judge 的校準。Use when specification 或 RCA 的決定留言挑出要做行為驗證的 AC 而要跑修改前後的比較、要建立或修改評估情境與參考解、要校準 judge 或改變受測與 judge 的配置，或 Human 要求驗證既有 ADR 的未驗證行為。SKIP when 主要需求是寫驗證報告或做獨立檢查、author Skill 的各部位、進行 discovery，或對 issue 做 RCA。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-evaluation/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-evaluation/BODY.md" -->

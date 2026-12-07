@@ -2,6 +2,7 @@
 name: nexpulse-author-skill-rules
 description: >-
   Author、validate 並 materialize Nexpulse Skill 的 canonical Rules 與 scoped RuleFile resources。Use when 使用者要求建立、修改、修正或同步 Skill Rules。SKIP when 主要需求是撰寫 Purpose、SOP 或其他非 Rules Skill 部位。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-rules/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md" -->

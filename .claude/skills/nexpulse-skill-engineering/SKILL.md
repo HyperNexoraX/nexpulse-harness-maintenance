@@ -1,7 +1,7 @@
 ---
 name: nexpulse-skill-engineering
 description: >-
-  協調 author-skill series 完成 Nexpulse Skill 的整體建立、重構與 polish，分析及整合所需的 Script／TemplateFile，並在 specification 確認後串接 ADR 彙整、authoring、補正與驗證。Use when 使用者要建立全新 Skill、整體重構或 polish 既有 Skill、希望一次協調 Frontmatter、Purpose、SOP 與 Rules 的 authoring，或要依 discovery session 已確認的 specification 開發 Skill。SKIP when 沒有 specification 而只需修改單一 Skill 部位、執行既有 Skill 的任務，或主要需求是 behavioral evaluation、promotion 或安裝。
+  依 router 表協調 Nexpulse Skill 的建立與修改，把要求接到各部位的 author、ADR 的彙整與維護、驗證、行為評估、跨來源協作或 kit 同步。Use when 使用者要建立新 Skill，修改、重構或 polish 既有 Skill 的任一部位（frontmatter、Purpose、SOP、Rules、TemplateFile、script），跨 Skill 抽離共用規則，依 discovery session 已確認的 specification 開發，更正、更新、取代或移出 ADR、查找已移出的決策，做驗證或行為評估，貢獻修改給其他來源或整合共同 upstream，或安裝、同步、檢查 Nexpulse kit。SKIP when 需求、範圍或決策還沒收斂而要先做 discovery，要記 issue、補證據或關閉 issue，要對 issue 做 RCA，或只是執行既有 Skill 的任務。
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-engineering/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-skill-engineering/BODY.md" -->

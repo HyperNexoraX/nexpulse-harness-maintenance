@@ -2,6 +2,7 @@
 name: nexpulse-author-skill-frontmatter
 description: >-
   建立、編輯、驗證並 materialize Nexpulse Skill 的 canonical frontmatter 與支援的 Host projections。Use when 建立 Nexpulse Skill、修改 name／description／human／agent invocation behavior、重建或同步 frontmatter、規劃 ongoing／released rename 或 revision，或重新產生 coding-agent Host projections。SKIP when 主要需求是撰寫 Purpose、Rules、SOP、resources、完整 logical Body、執行 behavioral evaluation，或 promotion。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/BODY.md" -->

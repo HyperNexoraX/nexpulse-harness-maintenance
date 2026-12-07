@@ -2,6 +2,7 @@
 name: nexpulse-extract-shared-rules
 description: >-
   從多個 Nexpulse Skills 提取共用 Rules，協調模組 ownership、consumer 引用遷移與語意保留。Use when 使用者要求跨 Skill 去重、抽離共用規則或調整既有共用規則的 ownership，且已有可比較的 Skill 內容。SKIP when 只需撰寫單一 Skill 的 Rules、直接編修已確認的共用 RuleFile，或抽離 SOP 或 Script 實作。
+disable-model-invocation: true
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-extract-shared-rules/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-extract-shared-rules/BODY.md" -->
