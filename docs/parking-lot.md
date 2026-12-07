@@ -9,6 +9,7 @@
 - 2026-12-04 M2 結束時看過：M2 期間也沒有 consumer 的真實使用，「沒再出現」說明不了缺口不重要。Human 決定全部保留，最後一欄不加 M2。
 - 2026-12-05 M3 結束時看過：M3 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M3。從 source PR #150 的已知限制加 4 列；active ADR 正文仍寫舊規則路徑（discovery-engine/0008、decision-records/0046）當時當成要改的更正，排進 M4；12-06 M4 設計時確認不算更正：dr/0041 規定正文的名稱後來改了不改寫，兩份寫入時路徑都正確。Human 選 U4 (a) 不改，也不放這裡。
 - 2026-12-07 M4 結束時看過：M4 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M4。M4 用 decision-records 取代 10 份 ADR，沒有碰到 #103、#116 的情況。從 source PR #151 的已知限制加 3 列。sv 的 description 與 Purpose 仍寫「改到行為」，是確定要改的矛盾，改 description 是 one-way，排進 M5，不放這裡。
+- 2026-12-07 S1 結束時看過：S1 期間仍沒有 consumer 的真實使用，原有的列除 #137 外全部保留，最後一欄不加 S1。#137 的缺口已由狀態表與 `rca_case.py validate` 修好，刪列。S1 取代 rca/0016、to-issues/0002 時遇到 #103 描述的情況一次，但不是 consumer 的真實使用，「真實使用中出現」維持 0。從 source PR #152 的已知限制加 3 列。rca 的 `tests/evaluation` 參考案件與 `tests/scenarios.md` 仍是舊範本，是評估解凍時確定要改的地方，記在計畫，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -16,7 +17,6 @@
 | 既有 ADR 的存量：多 session 的 ADR 取代舊 ADR 時 coverage 回 INCOMPLETE | source #116 | 2026-12-03 | 0 | M1 |
 | rca 案件紀錄：修改對象在 Skill 之外時，交接後由誰啟動修正 | source #81 | 2026-12-03 | 0 | M1 |
 | rca 案件紀錄：新的工具紀錄從哪來 | source #136 | 2026-12-03 | 0 | M1 |
-| rca Phase 4：草稿狀態沒寫 | source #137 | 2026-12-03 | 0 | M1 |
 | verification：獨立檢查的交辦放不進 session 紀錄 | source #122 | 2026-12-03 | 0 | M1 |
 | verification：獨立檢查後因其他原因修改，要不要重做 | source #131 | 2026-12-03 | 0 | M1 |
 | eval runner：受測 workspace 沒有 Git root | source #121 | 2026-12-03 | 0 | M1 |
@@ -26,7 +26,7 @@
 | discovery 啟動查找仍由 Agent 照 `find-open-sessions` card（原 startup Rule7）執行指令，沒有 CLI 查找（ADR discovery-engine/0005；M3 也沒加）；Agent 照新指令查錯或漏查時算一次 | source #118、PR #141 | 2026-12-03 | 0 | M1 |
 | rca 評估判準 C7-1a：在程式裡搜尋原因但沒讀到程式，算不算重做原因分析（減法 B 照事先的規則依 judge 判定計入下降） | 減法 B 第二輪不一致分類（本機實驗 branch `claude/experiment-rca-no-examples` b0c8c96，未 push） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 D-1／PD-3：以 Human 決定為條件、先寫出某條路徑的下一步，算不算已決定的路徑或已排定的修正 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
-| rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
+| rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決。S1 後狀態只在範本的狀態表，解凍時連同新範本重判 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 C2-3b：為指明引用 schema 的哪個欄位而寫出公式，算引用還是另寫進 SOP | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | frontmatter 部位表的 gate 欄連到整份 `scripts/frontmatter/README.md`，`skill_lint load` 把 18.8 KB 全算進 play Phase 3 第 5 步 | M1 回顧 | 2026-12-03 | 0 | |
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
@@ -38,3 +38,6 @@
 | decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進 30 張（58 KB）；`decision_records` README（25.5 KB）整檔算進來；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖與 `session_context` README（33 KB）。和 frontmatter、discovery 那兩列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | skill-evaluation/0003 寫「評估情境的判準由修改 Skill 的 PR 做獨立檢查核對」；sv/0014 之後，只改評估情境的 PR 是可逆的，沒有獨立檢查，只靠 PR review。評估解凍時重判 0003 要不要取代；解凍前出現只改情境的 PR 時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | decision-records 判為不進的 `D` 理由只寫在回報與 PR 描述，不進 repo（dr/0048、0050–0052）。session 移出 tree 後，只能從 `D` 本身判斷為什麼不進。之後要追某個 `D` 為什麼沒進 ADR 卻查不到時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
+| `rca_case.py` 只檢查已知的六個舊位置有沒有狀態字眼，其他位置出現狀態不會被抓到；Agent 把狀態寫進新的位置時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
+| Agent 是否照 BODY 的步驟呼叫 `rca_case.py validate` 沒有實測；真實的 RCA 案件沒跑 validate 就貼出留言、或結案時沒跑 `--closing` 時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
+| rca 的 closure 仍含 script 的 README 與 router 的 card 圖：Phase 1 closure 144 KB → 160 KB，是因為 `rca_case` 的 README／MAPPING 與 router 第 6 列經連結帶進 skill-engineering 的整串 card。和 frontmatter、discovery、decision-records 三列同型。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
