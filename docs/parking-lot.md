@@ -11,6 +11,12 @@
 - 2026-12-07 M4 結束時看過：M4 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M4。M4 用 decision-records 取代 10 份 ADR，沒有碰到 #103、#116 的情況。從 source PR #151 的已知限制加 3 列。sv 的 description 與 Purpose 仍寫「改到行為」，是確定要改的矛盾，改 description 是 one-way，排進 M5，不放這裡。
 - 2026-12-07 S1 結束時看過：S1 期間仍沒有 consumer 的真實使用，原有的列除 #137 外全部保留，最後一欄不加 S1。#137 的缺口已由狀態表與 `rca_case.py validate` 修好，刪列。S1 取代 rca/0016、to-issues/0002 時遇到 #103 描述的情況一次，但不是 consumer 的真實使用，「真實使用中出現」維持 0。從 source PR #152 的已知限制加 3 列。rca 的 `tests/evaluation` 參考案件與 `tests/scenarios.md` 仍是舊範本，是評估解凍時確定要改的地方，記在計畫，不放這裡。
 - 2026-12-07 M5 結束時看過：M5 期間仍沒有 consumer 的真實使用，原有的列全部保留，最後一欄不加 M5。M5 取代 skill-engineering/0001 時又遇到 #103 描述的情況一次，仍不是 consumer 的真實使用，「真實使用中出現」維持 0。M5 讓 rca 最大一步的 load 再加 2,082 bytes（router 與 to-issues 的 BODY 變大），同 S1 加的 rca closure 那列。從 source PR #153 的已知限制加 4 列。Host 路由沒有實測已由 `route/0012` 的重新評估條件承接，不放這裡。
+- 2026-12-08 S2 結束時看過：S2 期間仍沒有 consumer 的真實使用。除了下面說的四列，其他列都保留，最後一欄不加 S2。
+  - 刪掉 frontmatter 部位表 gate 欄那一列：gate 欄改連到 `validate.md`（1,612 bytes），`scripts/frontmatter/README.md` 從 18,783 bytes 縮成 4,457。
+  - discovery、decision-records、rca 的 closure 三列，改寫成只剩 card 圖與 RuleFile 的部分，數字是 source `2e11d20` 的 `skill_lint load` 實測。
+  - rca 那一列原本寫了兩個原因。script 的 README 已由 S2 解掉，Phase 1 只剩 `rca_case` 的 README（2,202 bytes）。router 的 card 圖在 `3e218ef` 時就已不在 closure 裡，只帶進 skill-engineering 的 BODY。
+  - 沒有從 source PR #154 的已知限制加新列。
+  - S2 取代 author-skill-script `template/0002` 時又遇到 #103 描述的情況一次：0004 取代 0002 後，0003 的 `related` 仍指向 0002。仍不是 consumer 的真實使用，維持 0。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -29,19 +35,18 @@
 | rca 評估判準 D-1／PD-3：以 Human 決定為條件、先寫出某條路徑的下一步，算不算已決定的路徑或已排定的修正 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決。S1 後狀態只在範本的狀態表，解凍時連同新範本重判 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 C2-3b：為指明引用 schema 的哪個欄位而寫出公式，算引用還是另寫進 SOP | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
-| frontmatter 部位表的 gate 欄連到整份 `scripts/frontmatter/README.md`，`skill_lint load` 把 18.8 KB 全算進 play Phase 3 第 5 步 | M1 回顧 | 2026-12-03 | 0 | |
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
 | 入口 BODY 的 template 沒抽（Purpose、一步 SOP、一張表，是 M1 與 M2 入口的共同形狀）；C1 寫 coding router 入口時再抽 | M2 設計，source PR #149 | 2026-12-04 | 0 | |
 | discovery 有 5 對內容重疊、沒合併的 card：resume-from-checkpoint 與 backfill-verifiable、resume-from-checkpoint 與 one-place-each、unknowns-visible 與 clarification-markers、handoff-branch 與 focus-round、confirmation-visible 與 spec-ontology；用詞不同，`dups` 抓不到。只改了其中一張，或兩張給出不同做法時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 CLI README（33 KB）與 8 份模板（和 frontmatter 部位表連整份 README 同型）。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 8 份模板與 `session-fields.md`。S2 後最大那一步（Phase 3 第 5 步）closure 142,696 bytes，其中 card 60,082、template 38,857。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯，或真實 session 裡第二次手做同一串步驟時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時 `pause` 也回 UNFILLED_TEMPLATE。真實 session 想暫停卻被擋時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進 30 張（58 KB）；`decision_records` README（25.5 KB）整檔算進來；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖與 `session_context` README（33 KB）。和 frontmatter、discovery 那兩列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
+| decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進整個 card 圖；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖、模板與 command 檔。S2 後最大那一步（Phase 2 第 6 步）closure 199,005 bytes，其中 card 100,446、template 53,284、discovery 的 command 檔 22,003。和 discovery 那列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | skill-evaluation/0003 寫「評估情境的判準由修改 Skill 的 PR 做獨立檢查核對」；sv/0014 之後，只改評估情境的 PR 是可逆的，沒有獨立檢查，只靠 PR review。評估解凍時重判 0003 要不要取代；解凍前出現只改情境的 PR 時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | decision-records 判為不進的 `D` 理由只寫在回報與 PR 描述，不進 repo（dr/0048、0050–0052）。session 移出 tree 後，只能從 `D` 本身判斷為什麼不進。之後要追某個 `D` 為什麼沒進 ADR 卻查不到時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | `rca_case.py` 只檢查已知的六個舊位置有沒有狀態字眼，其他位置出現狀態不會被抓到；Agent 把狀態寫進新的位置時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Agent 是否照 BODY 的步驟呼叫 `rca_case.py validate` 沒有實測；真實的 RCA 案件沒跑 validate 就貼出留言、或結案時沒跑 `--closing` 時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
-| rca 的 closure 仍含 script 的 README 與 router 的 card 圖：Phase 1 closure 144 KB → 160 KB，是因為 `rca_case` 的 README／MAPPING 與 router 第 6 列經連結帶進 skill-engineering 的整串 card。和 frontmatter、discovery、decision-records 三列同型。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
+| rca 的 closure 仍含 RuleFile：S2 後最大那一步（Phase 6 第 4 步）closure 137,207 bytes，其中 RuleFile 73,721、別的 BODY 25,847、template 18,929、evaluation 的 command 檔 12,407；card 只有 1,517。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Router 第 4 列（跨來源貢獻的分享）與第 6 列（整合共同 upstream 的 merge）可逆性欄寫 one-way，表下說明「one-way：做獨立檢查」，兩列的序列卻沒有獨立檢查；M5 只在 kit 列寫明「以 preview 的核准把關，不做獨立檢查」。Agent 在分享或整合時多跑、漏跑獨立檢查，或為此停下來問時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | Router 沒有「收到獨立檢查的交辦」那一列：verification 改 `human` 後，檢查方靠交辦第一行指向的 play 進入。M5 盲測第 16 句只拿到「照這個做」時，回答是請 Human 叫用 verification。真實的交辦沒被照 play 執行、而去找入口或叫 Human 叫用時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | Codex 不隱式啟用 10 個 `human` 入口，但是否仍把它們的 description 放進 context 沒有查證；Grok Build CLI、Gemini CLI、OpenCode 沒有 intent 的 control，這 10 個在那裡仍會被自動路由。在這些 Host 上 Agent 自己挑了 `human` 入口時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
