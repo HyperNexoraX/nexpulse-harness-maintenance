@@ -16,6 +16,7 @@
   - discovery、decision-records、rca 的 closure 三列，改寫成只剩 card 圖與 RuleFile 的部分，數字是 source `2e11d20` 的 `skill_lint load` 實測。
   - rca 那一列原本寫了兩個原因。script 的 README 已由 S2 解掉，Phase 1 只剩 `rca_case` 的 README（2,202 bytes）。router 的 card 圖在 `3e218ef` 時就已不在 closure 裡，只帶進 skill-engineering 的 BODY。
   - 沒有從 source PR #154 的已知限制加新列。
+  - S2 取代 author-skill-script `template/0002` 時又遇到 #103 描述的情況一次：0004 取代 0002 後，0003 的 `related` 仍指向 0002。仍不是 consumer 的真實使用，維持 0。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
