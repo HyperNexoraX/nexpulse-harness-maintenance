@@ -4,9 +4,9 @@ description: >-
   Author、validate 並 materialize Nexpulse Skill 的 canonical Rules 與 scoped RuleFile resources。Use when 使用者要求建立、修改、修正或同步 Skill Rules。SKIP when 主要需求是撰寫 Purpose、SOP 或其他非 Rules Skill 部位。
 ---
 
-<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-rules/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md" -->
+<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-rules/" body="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-rules/BODY.md" -->
 
-讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-rules/BODY.md`。該檔是 authoritative logical Body；
+讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-rules/BODY.md`。該檔是 authoritative logical Body；
 不得將本 Host projection 視為第二份 semantics source。
 
 以上路徑以 consumer workspace root 為基準；canonical source root 為 `vendor/nexpulse-harness`。

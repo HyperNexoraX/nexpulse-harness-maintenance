@@ -5,9 +5,9 @@ description: >-
 disable-model-invocation: true
 ---
 
-<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-sop/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md" -->
+<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-sop/" body="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-sop/BODY.md" -->
 
-讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-sop/BODY.md`。該檔是 authoritative logical Body；
+讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-sop/BODY.md`。該檔是 authoritative logical Body；
 不得將本 Host projection 視為第二份 semantics source。
 
 以上路徑以 consumer workspace root 為基準；canonical source root 為 `vendor/nexpulse-harness`。
