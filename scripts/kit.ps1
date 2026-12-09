@@ -1,7 +1,7 @@
 # Thin workspace entry; all installation semantics belong to the pinned source.
 $ErrorActionPreference = 'Stop'
 $kitWorkspace = Split-Path -Parent $PSScriptRoot
-$kitScript = Join-Path $kitWorkspace 'vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py'
+$kitScript = Join-Path $kitWorkspace 'vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/kit/kit.py'
 if (-not (Test-Path -LiteralPath $kitScript -PathType Leaf)) {
     throw 'Initialize vendor/nexpulse-harness at the consumer gitlink before running kit commands.'
 }

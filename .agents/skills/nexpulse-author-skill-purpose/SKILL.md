@@ -1,12 +1,12 @@
 ---
 name: nexpulse-author-skill-purpose
 description: >-
-  建立、修改並核對 Nexpulse Skill 的 canonical Purpose。Use when 使用者要求建立、修改、修正或核對 Skill Purpose。SKIP when 主要需求是修改 Frontmatter、Rules、SOP、resources、完整 logical Body、Host projections、live released artifacts，或 promotion。
+  建立、修改並核對 Nexpulse Skill 的 canonical Purpose。Use when 使用者要求建立、修改、修正或核對 Skill Purpose。SKIP when 主要需求是修改 Frontmatter、Rules、SOP、resources、完整 logical Body 或 Host projections。
 ---
 
-<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-purpose/" body="vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-purpose/BODY.md" -->
+<!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-purpose/" body="vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-purpose/BODY.md" -->
 
-讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/ongoing/skills/nexpulse-author-skill-purpose/BODY.md`。該檔是 authoritative logical Body；
+讀取並完整遵循 `vendor/nexpulse-harness/nexpulse/skills/nexpulse-author-skill-purpose/BODY.md`。該檔是 authoritative logical Body；
 不得將本 Host projection 視為第二份 semantics source。
 
 以上路徑以 consumer workspace root 為基準；canonical source root 為 `vendor/nexpulse-harness`。
