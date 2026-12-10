@@ -17,6 +17,11 @@
   - rca 那一列原本寫了兩個原因。script 的 README 已由 S2 解掉，Phase 1 只剩 `rca_case` 的 README（2,202 bytes）。router 的 card 圖在 `3e218ef` 時就已不在 closure 裡，只帶進 skill-engineering 的 BODY。
   - 沒有從 source PR #154 的已知限制加新列。
   - S2 取代 author-skill-script `template/0002` 時又遇到 #103 描述的情況一次：0004 取代 0002 後，0003 的 `related` 仍指向 0002。仍不是 consumer 的真實使用，維持 0。
+- 2026-12-10 記憶整併結束時看過：consumer 的真實使用只有第一次實際整理（`nexpulse-curate-memory`），沒有碰到既有列描述的情況；其他 Skill 仍沒有 consumer 的真實使用。原有的列全部保留，最後一欄不加記憶整併。
+  - 12-10 從 source PR #156–#158 的偏離加了 4 列（maintenance #59）；frontmatter 指令那列已隨採用 `b0a0e62` 刪掉，剩 3 列。
+  - 第一次實際整理的 6 項觀察（source `develop/agent-memory/VERIFICATION.md` 的實際使用）：4 項加進來，是表格最後 4 列。另 2 項 Human 決定維持現狀：核准時間含 Agent 的時間，0008 已接受；改寫 `project` 類現況時 `finish` 還沒跑，影響小。
+  - AC5 量到的核准時間 9.8 分鐘（參考值 30），Human 判定可接受。
+  - AC3 中 submodule 用哪個 key、`archive` 還沒在實際使用中跑過、Antigravity 與 Codex 的上限，已寫在 ADR 的未決事項或 PR 的已知限制，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -54,3 +59,7 @@
 | skill-engineering `cards/spec-commits.md` 規定一份 specification 一個 PR，要分批時切成多份 specification；沒有規定 specification 已經 complete 之後才決定分批時怎麼做。記憶整併 bet 規格 complete 後才決定分三批，規格沒切，三個 PR 都在描述寫偏離。又有 complete 的規格要分批實作時算一次 | 記憶整併 bet，source PR #156–#158 | 2026-12-10 | 0 | |
 | discovery 的 session `complete` 之後沒有轉換能離開，`new-record`、`rename-record` 回 `SESSION_COMPLETE`；complete 之後才做的決定（記憶整併 bet 的 PR 切分）記不進 discovery，只寫在 PR 描述與 ADR 清單檔的 A 列。又有 complete 之後的決定要回寫 discovery 卻寫不進時算一次 | 記憶整併 bet，source PR #156 | 2026-12-10 | 0 | |
 | decision-records 的延後只有 `defer-other-objects`（約束其他對象、修改不在這次的 PR）；同一個對象分批實作、後面批次才實作的 `D` 沒有規則。`validate --repo-root` 會擋 `applies_to` 指到還不存在的檔案，記憶整併 bet 第一、二批比照那張 card 填「不進」，寫明隨哪一批進 ADR。又要延後同一個對象的 `D` 時算一次 | 記憶整併 bet，source PR #156、#157 | 2026-12-10 | 0 | |
+| `nexpulse-curate-memory` 的升級門檻看出現紀錄的總行數，不是上次決定之後新增的次數；上次整理已決定保留的記憶，下次照判準還會再被提出升級。下次整理又提出上次已決定保留的同一則時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 0 | |
+| curate-memory 的 card `row-approval` 要求核准是 Human 本人的回覆，沒寫明由另一個 session 原文轉來的核准算不算數；第一次整理照轉來的原話執行。又收到轉來的核准，Agent 停下來問或自行判斷時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
+| curate-memory 一個 topic 檔只能有一個去向；內容一部分要升級、一部分已不成立時，判準與範本沒有拆開處理的寫法，第一次整理只能寫在理由裡。又有一則要拆成兩個去向時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
+| curate-memory 提案表的記憶欄放完整的 description，在終端機裡表格很寬。又因表格太寬難讀時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
