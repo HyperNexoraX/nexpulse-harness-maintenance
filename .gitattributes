@@ -9,3 +9,4 @@
 /.codex/config.toml text eol=lf
 /scripts/** text eol=lf
 /docs/** text eol=lf
+/personal-rules/** text eol=lf
