@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nexpulse Curate Memory"
+  short_description: "把 hub 的記憶逐則照判準提出去向（封存、合併或改寫、升級成規範或 Skill、保留），Human 逐列核准後才封存或改寫，…"
+  default_prompt: "使用 $nexpulse-curate-memory 處理這項需求。"
