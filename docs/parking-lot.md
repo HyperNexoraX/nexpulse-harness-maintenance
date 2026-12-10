@@ -22,6 +22,10 @@
   - 第一次實際整理的 6 項觀察（source `develop/agent-memory/VERIFICATION.md` 的實際使用）：4 項加進來，是表格最後 4 列。另 2 項 Human 決定維持現狀：核准時間含 Agent 的時間，0008 已接受；改寫 `project` 類現況時 `finish` 還沒跑，影響小。
   - AC5 量到的核准時間 9.8 分鐘（參考值 30），Human 判定可接受。
   - AC3 中 submodule 用哪個 key、`archive` 還沒在實際使用中跑過、Antigravity 與 Codex 的上限，已寫在 ADR 的未決事項或 PR 的已知限制，不放這裡。
+- 2026-12-10 BODY 瘦身結束時看過：瘦身期間沒有 consumer 的真實使用；#163 的行為評估跑的是測試情境，不算。原有的列全部保留，最後一欄不加瘦身。Human 回「全部照建議」。
+  - discovery 與 rca 的 closure 兩列，數字改成 source `903a1b3` 的 `skill_lint load` 實測（換行正規化成 LF）。
+  - 從 source PR #163 的行為評估與 #164 的未驗證事項加 3 列，是表格最後 3 列。
+  - 舊版 CLI 讀不懂 `[D003]` 的關係行，寫在 #164 的相容性，只有跨版本開同一個 session 才會遇到，不放這裡。C1 要量的地圖停點等項目在瘦身設計 §6 與計畫，不放這裡。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -43,7 +47,7 @@
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
 | 入口 BODY 的 template 沒抽（Purpose、一步 SOP、一張表，是 M1 與 M2 入口的共同形狀）；C1 寫 coding router 入口時再抽 | M2 設計，source PR #149 | 2026-12-04 | 0 | |
 | discovery 有 5 對內容重疊、沒合併的 card：resume-from-checkpoint 與 backfill-verifiable、resume-from-checkpoint 與 one-place-each、unknowns-visible 與 clarification-markers、handoff-branch 與 focus-round、confirmation-visible 與 spec-ontology；用詞不同，`dups` 抓不到。只改了其中一張，或兩張給出不同做法時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 8 份模板與 `session-fields.md`。S2 後最大那一步（Phase 3 第 5 步）closure 142,696 bytes，其中 card 60,082、template 38,857。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 8 份模板與 `session-fields.md`。瘦身後（source `903a1b3`）最大那一步（Phase 3 第 5 步）closure 145,307 bytes，其中 card 60,107、template 39,394。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯，或真實 session 裡第二次手做同一串步驟時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時 `pause` 也回 UNFILLED_TEMPLATE。真實 session 想暫停卻被擋時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
 | decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進整個 card 圖；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖、模板與 command 檔。S2 後最大那一步（Phase 2 第 6 步）closure 199,005 bytes，其中 card 100,446、template 53,284、discovery 的 command 檔 22,003。和 discovery 那列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
@@ -51,7 +55,7 @@
 | decision-records 判為不進的 `D` 理由只寫在回報與 PR 描述，不進 repo（dr/0048、0050–0052）。session 移出 tree 後，只能從 `D` 本身判斷為什麼不進。之後要追某個 `D` 為什麼沒進 ADR 卻查不到時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | `rca_case.py` 只檢查已知的六個舊位置有沒有狀態字眼，其他位置出現狀態不會被抓到；Agent 把狀態寫進新的位置時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Agent 是否照 BODY 的步驟呼叫 `rca_case.py validate` 沒有實測；真實的 RCA 案件沒跑 validate 就貼出留言、或結案時沒跑 `--closing` 時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
-| rca 的 closure 仍含 RuleFile：S2 後最大那一步（Phase 6 第 4 步）closure 137,207 bytes，其中 RuleFile 73,721、別的 BODY 25,847、template 18,929、evaluation 的 command 檔 12,407；card 只有 1,517。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
+| rca 的 closure 仍含 RuleFile：瘦身後（source `903a1b3`）最大那一步（Phase 6 第 4 步）closure 139,158 bytes，其中 RuleFile 73,713、別的 BODY 25,847、template 18,929、command 檔 12,383；card 3,500（含 #163 新增的 `unfinished-fix-or-verification`）。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Router 第 4 列（跨來源貢獻的分享）與第 6 列（整合共同 upstream 的 merge）可逆性欄寫 one-way，表下說明「one-way：做獨立檢查」，兩列的序列卻沒有獨立檢查；M5 只在 kit 列寫明「以 preview 的核准把關，不做獨立檢查」。Agent 在分享或整合時多跑、漏跑獨立檢查，或為此停下來問時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | Router 沒有「收到獨立檢查的交辦」那一列：verification 改 `human` 後，檢查方靠交辦第一行指向的 play 進入。M5 盲測第 16 句只拿到「照這個做」時，回答是請 Human 叫用 verification。真實的交辦沒被照 play 執行、而去找入口或叫 Human 叫用時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | Codex 不隱式啟用 10 個 `human` 入口，但是否仍把它們的 description 放進 context 沒有查證；Grok Build CLI、Gemini CLI、OpenCode 沒有 intent 的 control，這 10 個在那裡仍會被自動路由。在這些 Host 上 Agent 自己挑了 `human` 入口時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
@@ -63,3 +67,6 @@
 | curate-memory 的 card `row-approval` 要求核准是 Human 本人的回覆，沒寫明由另一個 session 原文轉來的核准算不算數；第一次整理照轉來的原話執行。又收到轉來的核准，Agent 停下來問或自行判斷時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
 | curate-memory 一個 topic 檔只能有一個去向；內容一部分要升級、一部分已不成立時，判準與範本沒有拆開處理的寫法，第一次整理只能寫在理由裡。又有一則要拆成兩個去向時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
 | curate-memory 提案表的記憶欄放完整的 description，在終端機裡表格很寬。又因表格太寬難讀時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
+| rca 修正與驗證全部完成時仍問 Human 要不要補跑（#109 型）：#163 的行為評估中 develop 3/5、#163 5/5，各 5 次分不出是否已修好。真實 RCA 案件全部跑完而驗證通過，仍問要不要補跑時算一次 | BODY 瘦身，source PR #163 的行為評估 | 2026-12-10 | 0 | |
+| discovery 封存時會改寫 Agent 正在編輯的 specification 與 record（代號加中括號、檔尾區塊）。Claude Code 實測檔案被改後 Edit 不受阻；Codex 沒測。真實 session 中 Agent 因封存改動而編輯失敗，或為此重讀整份 specification 時算一次 | BODY 瘦身，source PR #164 | 2026-12-10 | 0 | |
+| discovery 的代號連結只用 markdown-it（VS Code 預覽的 parser）驗證，GitLab 與 Obsidian 沒實測點擊。Human 在這些檢視器點不到代號連結時算一次 | BODY 瘦身，source PR #164 | 2026-12-10 | 0 | |
