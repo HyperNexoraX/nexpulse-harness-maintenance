@@ -20,6 +20,8 @@
 - 在 feature branch 工作，經 PR／MR 以 merge commit 合併，不 squash。不直接 commit 到 main 或 develop，不改寫已共享的歷史。
 - 改 index 的操作（`git add`、`git mv`、`git commit`）循序執行。
 - 只移除 agent 自己為任務建立、已併入目標分支、工作區乾淨的 worktree；其他 worktree 要使用者明確要求才移除。
+- 對 linked worktree 用 `--git-dir` 下指令時，指向那個 worktree 自己的 gitdir（它的 `.git` 檔，或 `.git/modules/vendor/nexpulse-harness/worktrees/<name>`），不用主 gitdir 配 `--work-tree`，交辦給子任務的指令也一樣；主 gitdir 會拿主 checkout 的 HEAD 與 index 比對，`status` 列出整片假的修改。`worktree`、`branch` 這類 repository 層級的指令用主 gitdir 沒問題。
+- 移除裡面有 source worktree 的 maintenance worktree 時，先用 module gitdir 移除內層；它會連 `vendor/nexpulse-harness` 一起刪，`mkdir` 補回這個空目錄後，外層不加 `--force` 就能移除。
 - 跨 source 的貢獻與共同 upstream 的整合，照 source `nexpulse-skill-engineering` router 表的「跨來源貢獻」與「整合共同 upstream」兩列。共同 upstream 的 merge，要 Human 對具體的 head 與 base 審查。
 
 ## 回報
