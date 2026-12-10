@@ -1,5 +1,5 @@
 {
-  "generated-from": "51277adb560becfa565aec28f1f486214c8a5b8b",
+  "generated-from": "b0a0e62954172b0cd91c707045be28e06066ba0d",
   "hosts": [
     "claude-code",
     "codex"
@@ -57,15 +57,15 @@
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/derive_unicode_ranges/README.md": "633416c6dcd922b72051ca3c1ef29c4ed9a835c785e8c125a68c1b3f023c8038",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/derive_unicode_ranges/derive_unicode_ranges.py": "244e39bb6d3ca07d8a460d82e8490002d8593b766177979c8ec83b9c19d473dd",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/MAPPING.md": "f3372e5c535f65285915c861819241e5c8732a3fc1404282784eacac744285a3",
-    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/README.md": "4ea804d406d881adb3ff3b5c402eb342a6a72765732c4b88303fafb83a636725",
+    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/README.md": "be87e8db0146b33161ed122f756b914c6d6292ef9706b670f540800ed6b8d752",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/_mutation_protocol.py": "ac91f3e3272e4448e097f685d3eebc294885ced17df99896da3a35ddb7080c41",
-    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/apply.md": "e80f3833aec43e6b431fee41de361dd6a83db597934332f8030b3501eec9c882",
+    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/apply.md": "6089c68a877ab38027e790a6bc8e6a77f4276d23b2757983db8c48d721ddb1b5",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py": "1400a4b73d3eccbea1463c5eeaa25f715f4bbe2e958b357431b40f0319fb09fa",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/frontmatter.py.lock": "1d7708fe08a3b5e41630535257d4afcddb60e5aef2302047f16d33bd27846a90",
-    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/preview.md": "df53460ec4222f674836b59a6cac9f4dc1cd2aabbcb2609c9a98c5fceb2ecb10",
+    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/preview.md": "ed9922b80e7059684a9c7f414790dbd619e0c58c324757090113458d3a37cffb",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/resources/unicode-emoji-ranges.json": "f1dd9ba6863691baf34208064b09d42bff77c2dbb878c957a6636f4c70f790f2",
-    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/roots.md": "b4ef1be0a8d135e7a6b6eaa65f3b51b6e8ad2f59439275ffd1a5c33e484f748c",
-    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/validate.md": "562b79c790a4b579302841694bc7f425e749e2fb0a013784baa3c0183d6123d8",
+    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/roots.md": "03a08fdc88410ed9a11728b0c8608f2a374cd502d8c8d8749fdcbf581ffb37a8",
+    "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/frontmatter/validate.md": "4a822c01cd44ed5d3aff9aac0953ab6aa8da97ec30cc3ea5b19566887d15bc0e",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/kit/MAPPING.md": "d13c3a84734d2e2fce892ec7bf614551e3e1cd8ea07047d4b9a6d71527f7c920",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/kit/README.md": "4abfd6b0441c2d7dcf0f91f7dce1b8e43fb5ff188359f634990325ab35a7250e",
     "nexpulse/skills/nexpulse-author-skill-frontmatter/scripts/kit/install.md": "a68c9207e200326cea29beee2d8274609fb7d7cf3ba799b63627deea064e1f86",
@@ -2309,7 +2309,7 @@
       "to": "nexpulse/skills/nexpulse-to-issues/templates/enumerations.md"
     }
   ],
-  "revision": "51277adb560becfa565aec28f1f486214c8a5b8b",
+  "revision": "b0a0e62954172b0cd91c707045be28e06066ba0d",
   "schema-version": 1,
   "skills": [
     "nexpulse-author-skill-frontmatter",
