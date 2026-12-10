@@ -5,6 +5,7 @@
 ## 在哪裡改
 
 - 本 repo 擁有安裝設定（`.nexpulse/`）、source gitlink、生成的 Host 入口與 Host 設定（`.codex/config.toml`）。
+- `.claude/skills/` 與 `.agents/skills/` 裡不是 `nexpulse-*` 的 Skill 是 pstack 的原樣副本，不手改；版本與換版步驟見 README「pstack Skill」。
 - `vendor/nexpulse-harness` 是獨立的 source Git root。Skill 的內容、resources、scripts、tests 與修改理由，都在 source 的 feature branch 改。
 - 開始 source 工作前，讀 `vendor/nexpulse-harness/AGENTS.md` 與要用的 Skill Body。
 - Source 的 `reports/**`、`.inspiration/**` 與行為評估的執行結果（`develop/*/evaluation/runs/`、`evaluation/review/`、`evaluation/samples/`）預設不讀、不搜尋；什麼時候可以讀，見 source `AGENTS.md` 的「載入範圍」。從本 repo 根目錄開始的 session 不一定會載入 source 的 `AGENTS.md`，所以這裡列出路徑。

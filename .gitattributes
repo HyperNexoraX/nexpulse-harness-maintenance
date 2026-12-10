@@ -5,7 +5,7 @@
 /README.md text eol=lf
 /.nexpulse/*.json text eol=lf
 /.agents/skills/** text eol=lf
-/.claude/skills/nexpulse-*/** text eol=lf
+/.claude/skills/** text eol=lf
 /.codex/config.toml text eol=lf
 /scripts/** text eol=lf
 /docs/** text eol=lf

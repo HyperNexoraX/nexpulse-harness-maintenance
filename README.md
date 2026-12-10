@@ -1,6 +1,6 @@
 # Nexpulse Harness Maintenance
 
-Nexpulse 日常維護用的 workspace。Skill 的內容、resources 與工具在 submodule `vendor/nexpulse-harness`（source）；本 repo 版控 source 的 gitlink、安裝設定，以及 Codex 與 Claude Code 的生成入口。
+Nexpulse 日常維護用的 workspace。Skill 的內容、resources 與工具在 submodule `vendor/nexpulse-harness`（source）；本 repo 版控 source 的 gitlink、安裝設定、Codex 與 Claude Code 的生成入口，以及 pstack 的 Skill 副本。
 
 ## 啟動
 
@@ -51,6 +51,41 @@ Apply 不會代為 fetch、checkout、stage 或 commit。Framework 等其他 con
 ## 試用 source 的修改
 
 在 `vendor/nexpulse-harness` checkout 要試用的 source branch（未 commit 的修改也可以），執行 `./scripts/kit.ps1 preview --trial`，核准後 apply。這時 status 回 `TRIAL`，過不了 `--check-index` 的正式 gate。Source 的 PR 合併後，照上一節採用實際的 merge commit。
+
+## pstack Skill
+
+`.claude/skills/` 與 `.agents/skills/` 裡不是 `nexpulse-*` 的 Skill，是 [pstack](https://github.com/backnotprop/pstack)（`cursor/plugins/pstack` 的 mirror）`skills/` 的原樣副本，兩個目錄的內容相同，kit 不管。目前的版本是 `c1a4e9f5775f9230341c4863b8cbf2be90d668d8`。
+
+- 除了 `setup-pstack`，都只在明確呼叫時執行：Claude Code 看 `disable-model-invocation: true`，用 `/<name>` 呼叫；Codex 看各 Skill 的 `agents/openai.yaml`，用 `$<name>` 呼叫。
+- `setup-pstack` 會寫使用者層級的設定（例如 `~/.claude/rules/pstack-models.md`）。
+- 不手改副本。換版本時整份換掉，並照 pstack 補回執行權限（`core.filemode` 是 `false` 時，複製進來的檔一律記成 `100644`）：
+
+  ```powershell
+  Remove-Item build/pstack -Recurse -Force -ErrorAction SilentlyContinue
+  git -c core.autocrlf=false clone https://github.com/backnotprop/pstack.git build/pstack
+  git -C build/pstack checkout --detach FULL_PSTACK_SHA
+  $executables = git -C build/pstack ls-tree -r HEAD skills | Where-Object { $_ -like '100755 *' } |
+      ForEach-Object { ($_ -split "`t")[1] -replace '^skills/', '' }
+  foreach ($hostDir in '.claude/skills', '.agents/skills') {
+      Get-ChildItem $hostDir -Directory | Where-Object Name -notlike 'nexpulse-*' | Remove-Item -Recurse -Force
+      Copy-Item build/pstack/skills/* $hostDir -Recurse
+      git add -A $hostDir
+      foreach ($file in $executables) { git update-index --chmod=+x "$hostDir/$file" }
+  }
+  ```
+
+  這段會刪掉兩個目錄裡所有不是 `nexpulse-*` 的目錄，所以兩個目錄只放 nexpulse 與 pstack 的 Skill。接著核對 stage 的內容與權限和 pstack 一致，沒有輸出才算完成：
+
+  ```powershell
+  foreach ($name in (Get-ChildItem build/pstack/skills -Directory).Name) {
+      $expected = git -C build/pstack rev-parse "HEAD:skills/$name"
+      foreach ($hostDir in '.claude/skills', '.agents/skills') {
+          if ((git write-tree --prefix="$hostDir/$name/") -ne $expected) { "DIFF $hostDir/$name" }
+      }
+  }
+  ```
+
+  改這一節的版本後，在 feature branch commit，開 PR。
 
 ## 恢復已知版本
 
