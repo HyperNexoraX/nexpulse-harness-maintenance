@@ -4,7 +4,7 @@
     "codex"
   ],
   "installation-id": "nexpulse",
-  "revision": "903a1b36eed01e45e93a35f0c2b9b1cc645c5d8f",
+  "revision": "efa74d80ee4737b675dbc0767c2506de2baaf4ad",
   "schema-version": 1,
   "source": "vendor/nexpulse-harness"
 }
