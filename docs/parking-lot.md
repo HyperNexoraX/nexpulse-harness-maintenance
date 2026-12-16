@@ -26,6 +26,13 @@
   - discovery 與 rca 的 closure 兩列，數字改成 source `903a1b3` 的 `skill_lint load` 實測（換行正規化成 LF）。
   - 從 source PR #163 的行為評估與 #164 的未驗證事項加 3 列，是表格最後 3 列。
   - 舊版 CLI 讀不懂 `[D003]` 的關係行，寫在 #164 的相容性，只有跨版本開同一個 session 才會遇到，不放這裡。C1 要量的地圖停點等項目在瘦身設計 §6 與計畫，不放這裡。
+- 2026-12-16 kit 進化 A（實作品質）的 source 採用時看過：A 期間有 consumer 的真實使用：Framework 的 discovery（`develop/refactor-plan-decisions/`）與 coding 入口的 `refactor-and-fix`（Framework PR #498）。discovery 只算 12-14 晚上換到 source `6ed2221` 之後的部分，依據是 session 的 transcript。Human 回「都照建議」。
+  - 刪掉「入口 BODY 的 template 沒抽」那一列：C1 已寫完 coding 入口，沒有 template，步驟與 router 表的欄位仍和 skill-engineering 的入口一致。
+  - 四列在 Framework 的 discovery 各出現一次，從 0 改成 1：`complete` 之後的決定寫不回去、封存改寫正在編輯的檔、轉換命令被沒填完的骨架擋住、`context_refs` 沒有 CLI。後兩列發生的事和原本寫的條件不完全相同，條件一併放寬。
+  - discovery 的 closure 那一列記 A：Agent 都是單張讀 card，沒有照連結讀整串。
+  - Codex 那一列的 `human` 入口從 10 個改成 11 個（多了 `nexpulse-coding-engineering`）。
+  - 其他列保留，最後一欄不加 A：它們描述的情況這段期間沒有在 consumer 用到。
+  - A 的真實重構加 5 列，是表格最後 5 列，各記出現一次。不開 source PR 2：五個都只出現一次，也都改得回來。
 
 | 缺口 | 來源 | 移入 | 真實使用中出現 | 沒再出現的 bet |
 |---|---|---|---|---|
@@ -45,11 +52,10 @@
 | rca 評估判準 P2-3：修正建議附註「路徑由整合評估決定」或寫「尚無決定」，算不算在結案段以外另寫待決。S1 後狀態只在範本的狀態表，解凍時連同新範本重判 | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | rca 評估判準 C2-3b：為指明引用 schema 的哪個欄位而寫出公式，算引用還是另寫進 SOP | 減法 B 第二輪不一致分類（同一個實驗 branch） | 2026-12-03 | 0 | M1 |
 | `skill_lint dups` 目前只報出樣板句（26 組），沒有規則語意的重複；下次真的要找共用規則時，看它的線索有沒有用 | M1 回顧 | 2026-12-03 | 0 | |
-| 入口 BODY 的 template 沒抽（Purpose、一步 SOP、一張表，是 M1 與 M2 入口的共同形狀）；C1 寫 coding router 入口時再抽 | M2 設計，source PR #149 | 2026-12-04 | 0 | |
 | discovery 有 5 對內容重疊、沒合併的 card：resume-from-checkpoint 與 backfill-verifiable、resume-from-checkpoint 與 one-place-each、unknowns-visible 與 clarification-markers、handoff-branch 與 focus-round、confirmation-visible 與 spec-ontology；用詞不同，`dups` 抓不到。只改了其中一張，或兩張給出不同做法時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 8 份模板與 `session-fields.md`。瘦身後（source `903a1b3`）最大那一步（Phase 3 第 5 步）closure 145,307 bytes，其中 card 60,107、template 39,394。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯，或真實 session 裡第二次手做同一串步驟時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
-| discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時 `pause` 也回 UNFILLED_TEMPLATE。真實 session 想暫停卻被擋時算一次 | M3，source PR #150 | 2026-12-05 | 0 | |
+| discovery Phase 3 第 2 步以後的 closure 仍含整個 card 圖：card 經 handoff-branch → resume-from-checkpoint → one-place-each 連到 8 份模板與 `session-fields.md`。瘦身後（source `903a1b3`）最大那一步（Phase 3 第 5 步）closure 145,307 bytes，其中 card 60,107、template 39,394。Agent 實際照連結讀了整串時算一次 | M3，source PR #150 | 2026-12-05 | 0 | A |
+| discovery 的 `context_refs` 沒有 CLI 命令，Agent 直接改 SESSION 再 `checkpoint`。手改出錯、真實 session 裡第二次手做同一串步驟，或題目換了卻整段沒更新時算一次。Framework 的 discovery 從 2026-12-14 到 12-16 complete 都停在 `R23`，沒有看到造成錯誤 | M3，source PR #150 | 2026-12-05 | 1 | |
+| discovery 的轉換命令最後一定封存，session 有還沒填完的 record 骨架時，`pause`、`receive` 等轉換命令都回 UNFILLED_TEMPLATE。真實 session 的任何轉換命令因此被擋時算一次。2026-12-15 Framework 的 discovery 先建了 decision 骨架，保存 Human 回答的 `receive` 被擋，補完骨架後才成功 | M3，source PR #150 | 2026-12-05 | 1 | |
 | decision-records 的 closure 仍含整個 card 圖：Phase 2 碰到一張 card，就經連結帶進整個 card 圖；`cards/removal.md` 經 discovery `find-open-sessions` 帶進 discovery 的 card 圖、模板與 command 檔。S2 後最大那一步（Phase 2 第 6 步）closure 199,005 bytes，其中 card 100,446、template 53,284、discovery 的 command 檔 22,003。和 discovery 那列同型。Agent 實際照連結讀了整串時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | skill-evaluation/0003 寫「評估情境的判準由修改 Skill 的 PR 做獨立檢查核對」；sv/0014 之後，只改評估情境的 PR 是可逆的，沒有獨立檢查，只靠 PR review。評估解凍時重判 0003 要不要取代；解凍前出現只改情境的 PR 時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
 | decision-records 判為不進的 `D` 理由只寫在回報與 PR 描述，不進 repo（dr/0048、0050–0052）。session 移出 tree 後，只能從 `D` 本身判斷為什麼不進。之後要追某個 `D` 為什麼沒進 ADR 卻查不到時算一次 | M4，source PR #151 | 2026-12-07 | 0 | |
@@ -58,15 +64,20 @@
 | rca 的 closure 仍含 RuleFile：瘦身後（source `903a1b3`）最大那一步（Phase 6 第 4 步）closure 139,158 bytes，其中 RuleFile 73,713、別的 BODY 25,847、template 18,929、command 檔 12,383；card 3,500（含 #163 新增的 `unfinished-fix-or-verification`）。Agent 實際照連結讀了整串時算一次 | S1，source PR #152 | 2026-12-07 | 0 | |
 | Router 第 4 列（跨來源貢獻的分享）與第 6 列（整合共同 upstream 的 merge）可逆性欄寫 one-way，表下說明「one-way：做獨立檢查」，兩列的序列卻沒有獨立檢查；M5 只在 kit 列寫明「以 preview 的核准把關，不做獨立檢查」。Agent 在分享或整合時多跑、漏跑獨立檢查，或為此停下來問時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | Router 沒有「收到獨立檢查的交辦」那一列：verification 改 `human` 後，檢查方靠交辦第一行指向的 play 進入。M5 盲測第 16 句只拿到「照這個做」時，回答是請 Human 叫用 verification。真實的交辦沒被照 play 執行、而去找入口或叫 Human 叫用時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
-| Codex 不隱式啟用 10 個 `human` 入口，但是否仍把它們的 description 放進 context 沒有查證；Grok Build CLI、Gemini CLI、OpenCode 沒有 intent 的 control，這 10 個在那裡仍會被自動路由。在這些 Host 上 Agent 自己挑了 `human` 入口時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
+| Codex 不隱式啟用 11 個 `human` 入口，但是否仍把它們的 description 放進 context 沒有查證；Grok Build CLI、Gemini CLI、OpenCode 沒有 intent 的 control，這 11 個在那裡仍會被自動路由。在這些 Host 上 Agent 自己挑了 `human` 入口時算一次 | M5，source PR #153 | 2026-12-07 | 0 | |
 | frontmatter card `one-decision-at-a-time`（一次處理一個語意決定）和主 session 一次問 U1–Un「照建議／我要改」的做法，有兩種讀法：一份設計提案的同意，或違反這張 card。Human 在合併的詢問中漏看某一項、事後要改時算一次 | M5，source PR #153（獨立檢查「未核對」） | 2026-12-07 | 0 | |
 | skill-engineering `cards/spec-commits.md` 規定一份 specification 一個 PR，要分批時切成多份 specification；沒有規定 specification 已經 complete 之後才決定分批時怎麼做。記憶整併 bet 規格 complete 後才決定分三批，規格沒切，三個 PR 都在描述寫偏離。又有 complete 的規格要分批實作時算一次 | 記憶整併 bet，source PR #156–#158 | 2026-12-10 | 0 | |
-| discovery 的 session `complete` 之後沒有轉換能離開，`new-record`、`rename-record` 回 `SESSION_COMPLETE`；complete 之後才做的決定（記憶整併 bet 的 PR 切分）記不進 discovery，只寫在 PR 描述與 ADR 清單檔的 A 列。又有 complete 之後的決定要回寫 discovery 卻寫不進時算一次 | 記憶整併 bet，source PR #156 | 2026-12-10 | 0 | |
+| discovery 的 session `complete` 之後沒有轉換能離開，`new-record`、`rename-record` 回 `SESSION_COMPLETE`；complete 之後才做的決定（記憶整併 bet 的 PR 切分）記不進 discovery，只寫在 PR 描述與 ADR 清單檔的 A 列。又有 complete 之後的決定要回寫 discovery 卻寫不進時算一次。2026-12-16 Framework 的 discovery complete 之後，Human 才確認「測試 helper 的收斂由 A 先做」，只能交給後面的文件 PR 直接改 specification | 記憶整併 bet，source PR #156 | 2026-12-10 | 1 | |
 | decision-records 的延後只有 `defer-other-objects`（約束其他對象、修改不在這次的 PR）；同一個對象分批實作、後面批次才實作的 `D` 沒有規則。`validate --repo-root` 會擋 `applies_to` 指到還不存在的檔案，記憶整併 bet 第一、二批比照那張 card 填「不進」，寫明隨哪一批進 ADR。又要延後同一個對象的 `D` 時算一次 | 記憶整併 bet，source PR #156、#157 | 2026-12-10 | 0 | |
 | `nexpulse-curate-memory` 的升級門檻看出現紀錄的總行數，不是上次決定之後新增的次數；上次整理已決定保留的記憶，下次照判準還會再被提出升級。下次整理又提出上次已決定保留的同一則時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 0 | |
 | curate-memory 的 card `row-approval` 要求核准是 Human 本人的回覆，沒寫明由另一個 session 原文轉來的核准算不算數；第一次整理照轉來的原話執行。又收到轉來的核准，Agent 停下來問或自行判斷時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
 | curate-memory 一個 topic 檔只能有一個去向；內容一部分要升級、一部分已不成立時，判準與範本沒有拆開處理的寫法，第一次整理只能寫在理由裡。又有一則要拆成兩個去向時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
 | curate-memory 提案表的記憶欄放完整的 description，在終端機裡表格很寬。又因表格太寬難讀時算一次 | 記憶整併 bet，第一次實際整理 | 2026-12-10 | 1 | |
 | rca 修正與驗證全部完成時仍問 Human 要不要補跑（#109 型）：#163 的行為評估中 develop 3/5、#163 5/5，各 5 次分不出是否已修好。真實 RCA 案件全部跑完而驗證通過，仍問要不要補跑時算一次 | BODY 瘦身，source PR #163 的行為評估 | 2026-12-10 | 0 | |
-| discovery 封存時會改寫 Agent 正在編輯的 specification 與 record（代號加中括號、檔尾區塊）。Claude Code 實測檔案被改後 Edit 不受阻；Codex 沒測。真實 session 中 Agent 因封存改動而編輯失敗，或為此重讀整份 specification 時算一次 | BODY 瘦身，source PR #164 | 2026-12-10 | 0 | |
+| discovery 封存時會改寫 Agent 正在編輯的 specification 與 record（代號加中括號、檔尾區塊）。Claude Code 實測檔案被改後 Edit 不受阻；Codex 沒測。真實 session 中 Agent 因封存改動而編輯失敗，或為此重讀整份 specification 時算一次。2026-12-15 Framework 的 discovery 封存把 `Q022` 改成 `[Q022]`，Agent 接著 Edit 找不到原文，重查後補上 | BODY 瘦身，source PR #164 | 2026-12-10 | 1 | |
 | discovery 的代號連結只用 markdown-it（VS Code 預覽的 parser）驗證，GitLab 與 Obsidian 沒實測點擊。Human 在這些檢視器點不到代號連結時算一次 | BODY 瘦身，source PR #164 | 2026-12-10 | 0 | |
+| play `refactor-and-fix` Phase 1 沒有要求查 consumer 既有的 issue；#498 施工後才第一次讀到同類的 CR-114。又有計畫漏掉已經記過的同類 issue 時算一次 | A，Framework PR #498 | 2026-12-16 | 1 | |
+| 釘住現況時（play `refactor-and-fix` Phase 1 第 2 步與 card `pin-before-move`）沒有要求看規則守的對象還在不在；#498 照舊保留守著已刪除專案的 3 個測試與 1 條規則，沒有提出來。又有計畫把守著已刪除對象的測試當成保護而沒有提出來時算一次 | A，Framework PR #498 | 2026-12-16 | 1 | |
+| card `move-all-callers` 寫「先刪再加」，也寫每個 commit 都保持釘住的測試通過；收斂的目標還不存在時，刪和加要放在同一個 commit 才能兩條都滿足，card 沒有寫。#498 先 commit 新的 `ProjectFile`，之後才刪舊的。又先 commit 新的、之後才刪舊的時算一次 | A，Framework PR #498 | 2026-12-16 | 1 | |
+| card `lever-script` 沒有分大小，只改一行的同類也要寫 script、和手改比對、一起 commit；#498 有 4 處只改一行的用一次性的 script 改，沒比對也沒 commit。又有小修改沒留下 script 時算一次 | A，Framework PR #498 | 2026-12-16 | 1 | |
+| play `refactor-and-fix` Phase 5 要求回報「已排除的可能」，#498 的回報沒有寫這一項。又漏同一項時算一次 | A，Framework PR #498 | 2026-12-16 | 1 | |
