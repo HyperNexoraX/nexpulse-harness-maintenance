@@ -1,0 +1,10 @@
+# Orca 建立 worktree 時讀這個檔（讀的是新 worktree checkout 出來的版本）。
+# Windows 上 setup 以 .cmd 語法逐行執行，任一行失敗就停。
+scripts:
+  # 新 worktree 的 submodule 不會自動初始化。
+  # kit 的 source 取完整歷史，之後同步 kit 要 fetch 與比對 revision。
+  setup: |
+    git submodule update --init vendor/nexpulse-harness
+
+# Skill 入口指向 vendor/nexpulse-harness 裡的 BODY.md，setup 完成前 agent 讀不到。
+setupAgentStartupPolicy: wait-for-setup
