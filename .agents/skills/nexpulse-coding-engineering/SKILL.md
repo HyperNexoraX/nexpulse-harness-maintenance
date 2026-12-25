@@ -1,7 +1,7 @@
 ---
 name: nexpulse-coding-engineering
 description: >-
-  把加或改一個功能從例子帶到會失敗的驗收測試並合併例子；重構與修 bug 先交一份含根因、同類與底層工具的計畫，Human 確認後才改。Use when 使用者要加或改功能且能舉例，要重構或修 bug，或實作已驗收要合併例子。SKIP when 主要需求是文件、對 issue 做 RCA，或改善寫不出可觀察的例子也不是重構。
+  把加或改一個功能從例子帶到會失敗的驗收測試，照確認過的測試做到綠，驗收後合併例子；重構與修 bug 先交一份含根因、同類與底層工具的計畫，Human 確認後才改。Use when 使用者要加或改功能且能舉例，要把確認過的紅燈測試做到綠，要重構或修 bug，或實作已驗收要合併例子。SKIP when 主要需求是文件、對 issue 做 RCA，或改善寫不出可觀察的例子也不是重構。
 ---
 
 <!-- nexpulse:logical-body=linked entity="vendor/nexpulse-harness/nexpulse/skills/nexpulse-coding-engineering/" body="vendor/nexpulse-harness/nexpulse/skills/nexpulse-coding-engineering/BODY.md" -->

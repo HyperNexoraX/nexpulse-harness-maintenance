@@ -1,6 +1,6 @@
 interface:
   display_name: "Nexpulse Coding Engineering"
-  short_description: "把加或改一個功能從例子帶到會失敗的驗收測試並合併例子"
+  short_description: "把加或改一個功能從例子帶到會失敗的驗收測試，照確認過的測試做到綠，驗收後合併例子"
   default_prompt: "使用 $nexpulse-coding-engineering 處理這項需求。"
 policy:
   allow_implicit_invocation: false
